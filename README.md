@@ -29,13 +29,13 @@ It helps businesses monitor stock levels, supplier performance, and demand patte
 ## 📸 Screenshots
 
 ### 📌 Dashboard View
-![Dashboard](screenshots/dashboard.jpeg)
+![Dashboard](screenshots/dashboard.png)
 
 ### 📌 Supplier Analysis Chart
-![Chart](screenshots/chart.jpeg)
+![Chart](screenshots/sales.png)
 
 ### 📌 Inventory Report
-![Report](screenshots/report.jpeg)
+![Report](screenshots/report.png)
 
 ---
 
