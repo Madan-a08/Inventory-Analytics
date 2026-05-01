@@ -1,115 +1,74 @@
-const BASE_URL = "http://127.0.0.1:5000";
-
-console.log("Script Loaded");
+const BASE = "http://127.0.0.1:5000";
 
 // Load KPIs
 function loadKPIs() {
-    fetch(`${BASE_URL}/api/kpis`)
+    fetch(`${BASE}/api/kpis`)
         .then(res => res.json())
         .then(data => {
-            console.log("KPI:", data);
+            console.log("API DATA:", data);
 
-            document.getElementById("sales").innerText =
-                data.total_sales.toLocaleString();
+            const p = document.getElementById("products");
+            const l = document.getElementById("low");
+            const d = document.getElementById("demand");
+            const v = document.getElementById("value");
 
-            document.getElementById("orders").innerText =
-                data.total_orders.toLocaleString();
-
-            document.getElementById("aov").innerText =
-                data.avg_order_value.toLocaleString();
+            if (p) p.innerText = data.total_products;
+            if (l) l.innerText = data.low_stock;
+            if (d) d.innerText = data.avg_demand;
+            if (v) v.innerText = data.inventory_value;
         })
-        .catch(err => console.error(err));
+        .catch(err => console.error("KPI error:", err));
 }
 
-// Sales Trend Chart
-function loadSalesChart() {
-    fetch(`${BASE_URL}/api/sales_by_month`)
+// Load Alerts
+function loadAlerts() {
+    fetch(`${BASE}/api/alerts`)
         .then(res => res.json())
         .then(data => {
-            const labels = data.map(d => d.order_date);
-            const values = data.map(d => d.total_price);
+            const ul = document.getElementById("alerts");
+            if (!ul) return;
 
-            new Chart(document.getElementById("salesChart"), {
-                type: "line",
-                data: {
-                    labels: labels,
-                    datasets: [{
-                        label: "Sales",
-                        data: values
-                    }]
-                }
+            ul.innerHTML = "";
+
+            data.slice(0, 5).forEach(item => {
+                let li = document.createElement("li");
+                li.innerText = `${item.product_name} is low in stock`;
+                ul.appendChild(li);
             });
         });
 }
 
-// Category Chart
-function loadCategoryChart() {
-    fetch(`${BASE_URL}/api/top_categories`)
+// Load Supplier Chart
+function loadSuppliers() {
+    fetch(`${BASE}/api/suppliers`)
         .then(res => res.json())
         .then(data => {
-            const labels = data.map(d => d.product_category);
-            const values = data.map(d => d.total_price);
+            const ctx = document.getElementById("supplierChart");
+            if (!ctx) return;
 
-            new Chart(document.getElementById("categoryChart"), {
+            new Chart(ctx, {
                 type: "bar",
                 data: {
-                    labels: labels,
+                    labels: data.map(x => x.supplier),
                     datasets: [{
-                        label: "Sales",
-                        data: values
+                        label: "Stock Quantity",
+                        data: data.map(x => x.stock_quantity)
                     }]
                 }
             });
         });
 }
 
-// Generate Report
-function generateReport() {
-    const start = document.getElementById("start").value;
-    const end = document.getElementById("end").value;
-
-    if (!start || !end) {
-        alert("Please select dates");
-        return;
-    }
-
-    window.open(`${BASE_URL}/api/generate_report?start=${start}&end=${end}`);
+// Download report
+function downloadReport() {
+    window.open(`${BASE}/api/report`);
 }
 
+// 🔥 FIX: ensure DOM is loaded before running
+document.addEventListener("DOMContentLoaded", function () {
+    console.log("Page Loaded");
 
-// Load everything on page load
-window.onload = function () {
     loadKPIs();
-    loadSalesChart();
-    loadCategoryChart();
-};
-function loadCategoryFilter() {
-    fetch(`${BASE_URL}/api/top_categories`)
-        .then(res => res.json())
-        .then(data => {
-            const select = document.getElementById("categoryFilter");
-
-            data.forEach(item => {
-                let option = document.createElement("option");
-                option.value = item.product_category;
-                option.text = item.product_category;
-                select.appendChild(option);
-            });
-        });
-}
-function loadGrowth() {
-    fetch(`${BASE_URL}/api/monthly_growth`)
-        .then(res => res.json())
-        .then(data => {
-            const latest = data[data.length - 1];
-            document.getElementById("growth").innerText =
-                latest.total_price.toFixed(2);
-        });
-}
-window.onload = function () {
-    loadKPIs();
-    loadSalesChart();
-    loadCategoryChart();
-    loadCategoryFilter();
-    loadGrowth();
-};
+    loadAlerts();
+    loadSuppliers();
+});

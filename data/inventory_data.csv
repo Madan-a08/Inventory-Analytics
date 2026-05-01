@@ -1,0 +1,801 @@
+product_id,product_name,category,supplier,stock_quantity,reorder_level,price,monthly_demand,last_restock_date,warehouse_location
+1,Shoes,Furniture,SupplyHub,419,90,3248,39,2026-04-02 22:54:52.469667,Delhi
+2,Bag,Fashion,Global Traders,204,37,1477,24,2026-04-13 22:54:52.469680,Bangalore
+3,Shoes,Fashion,SupplyHub,369,20,3533,37,2026-03-07 22:54:52.469685,Mumbai
+4,Phone,Fashion,ABC Corp,230,80,3284,198,2026-03-22 22:54:52.469689,Mumbai
+5,Bag,Electronics,ABC Corp,272,64,2943,139,2026-03-21 22:54:52.469692,Bangalore
+6,Bag,Electronics,SupplyHub,326,27,692,105,2026-04-13 22:54:52.469696,Mumbai
+7,Chair,Furniture,ABC Corp,300,88,4913,46,2026-04-07 22:54:52.469700,Mumbai
+8,Phone,Furniture,SupplyHub,449,25,4883,28,2026-03-03 22:54:52.469704,Delhi
+9,Shoes,Electronics,SupplyHub,433,82,1386,161,2026-04-08 22:54:52.469707,Bangalore
+10,Shoes,Furniture,Global Traders,9,48,3963,73,2026-04-11 22:54:52.469711,Mumbai
+11,Bag,Furniture,ABC Corp,166,36,4842,167,2026-04-11 22:54:52.469715,Mumbai
+12,Laptop,Fashion,Global Traders,66,38,715,30,2026-04-06 22:54:52.469718,Bangalore
+13,Laptop,Fashion,ABC Corp,280,40,3756,94,2026-03-30 22:54:52.469722,Delhi
+14,Phone,Electronics,ABC Corp,334,53,861,24,2026-03-27 22:54:52.469726,Mumbai
+15,Bag,Electronics,Global Traders,27,73,1516,89,2026-03-19 22:54:52.469729,Mumbai
+16,Watch,Furniture,Global Traders,27,40,4753,31,2026-04-03 22:54:52.469733,Mumbai
+17,Phone,Furniture,Global Traders,155,37,1923,135,2026-03-12 22:54:52.469736,Bangalore
+18,Shoes,Electronics,ABC Corp,160,95,801,119,2026-03-29 22:54:52.469740,Bangalore
+19,Chair,Electronics,ABC Corp,325,81,4368,65,2026-03-25 22:54:52.469743,Mumbai
+20,Watch,Furniture,SupplyHub,176,81,3837,102,2026-03-02 22:54:52.469747,Bangalore
+21,Bag,Furniture,Global Traders,52,34,2651,92,2026-03-03 22:54:52.469750,Mumbai
+22,Phone,Furniture,Global Traders,1,40,1186,52,2026-03-24 22:54:52.469753,Delhi
+23,Bag,Furniture,SupplyHub,413,40,1283,147,2026-04-15 22:54:52.469757,Mumbai
+24,Bag,Furniture,ABC Corp,382,40,4965,104,2026-03-02 22:54:52.469761,Mumbai
+25,Phone,Electronics,ABC Corp,156,23,4135,172,2026-03-08 22:54:52.469764,Bangalore
+26,Shoes,Electronics,SupplyHub,227,69,1495,41,2026-04-05 22:54:52.469768,Delhi
+27,Bag,Electronics,Global Traders,29,73,639,199,2026-04-21 22:54:52.469771,Mumbai
+28,Phone,Electronics,SupplyHub,216,51,742,178,2026-03-07 22:54:52.469775,Mumbai
+29,Bag,Fashion,ABC Corp,68,94,1206,73,2026-03-09 22:54:52.469778,Delhi
+30,Watch,Fashion,SupplyHub,235,27,4175,12,2026-04-05 22:54:52.469782,Delhi
+31,Watch,Electronics,SupplyHub,430,62,4918,49,2026-04-27 22:54:52.469785,Bangalore
+32,Laptop,Electronics,Global Traders,335,42,4131,42,2026-04-18 22:54:52.469789,Bangalore
+33,Phone,Furniture,SupplyHub,16,54,1781,43,2026-03-05 22:54:52.469797,Bangalore
+34,Chair,Fashion,SupplyHub,332,73,1225,87,2026-03-18 22:54:52.469800,Bangalore
+35,Laptop,Furniture,SupplyHub,188,46,4103,156,2026-03-28 22:54:52.469803,Mumbai
+36,Bag,Electronics,SupplyHub,492,35,2774,93,2026-03-10 22:54:52.469807,Mumbai
+37,Bag,Furniture,SupplyHub,24,40,819,113,2026-03-19 22:54:52.469810,Mumbai
+38,Bag,Furniture,SupplyHub,25,76,2613,180,2026-04-28 22:54:52.469814,Bangalore
+39,Bag,Furniture,SupplyHub,336,92,1894,59,2026-04-07 22:54:52.469817,Mumbai
+40,Bag,Electronics,Global Traders,183,46,686,178,2026-03-25 22:54:52.469821,Bangalore
+41,Chair,Furniture,SupplyHub,353,51,2707,52,2026-04-15 22:54:52.469824,Bangalore
+42,Laptop,Fashion,Global Traders,140,61,637,38,2026-03-03 22:54:52.469827,Bangalore
+43,Shoes,Fashion,Global Traders,366,86,940,86,2026-03-02 22:54:52.469831,Mumbai
+44,Laptop,Fashion,Global Traders,499,99,3432,11,2026-04-01 22:54:52.469834,Delhi
+45,Watch,Electronics,ABC Corp,82,88,3188,200,2026-03-26 22:54:52.469838,Delhi
+46,Laptop,Furniture,Global Traders,250,32,4768,183,2026-03-27 22:54:52.469841,Delhi
+47,Chair,Electronics,SupplyHub,279,51,2689,157,2026-04-14 22:54:52.469845,Mumbai
+48,Chair,Furniture,SupplyHub,409,42,1528,153,2026-04-11 22:54:52.469849,Mumbai
+49,Phone,Fashion,ABC Corp,9,65,2725,118,2026-04-21 22:54:52.469852,Mumbai
+50,Shoes,Electronics,ABC Corp,210,39,3321,143,2026-03-12 22:54:52.469856,Mumbai
+51,Shoes,Fashion,ABC Corp,341,79,1161,30,2026-04-07 22:54:52.469859,Mumbai
+52,Laptop,Fashion,Global Traders,334,61,534,124,2026-03-01 22:54:52.469863,Mumbai
+53,Laptop,Furniture,ABC Corp,267,22,3421,107,2026-04-08 22:54:52.469867,Mumbai
+54,Laptop,Furniture,Global Traders,415,71,1178,113,2026-03-19 22:54:52.469870,Bangalore
+55,Watch,Electronics,ABC Corp,274,57,1325,18,2026-04-08 22:54:52.469874,Delhi
+56,Laptop,Electronics,SupplyHub,171,36,2890,108,2026-03-21 22:54:52.469877,Mumbai
+57,Laptop,Fashion,Global Traders,318,42,1280,115,2026-03-16 22:54:52.469881,Delhi
+58,Shoes,Fashion,Global Traders,42,93,4461,176,2026-04-22 22:54:52.469884,Mumbai
+59,Bag,Furniture,SupplyHub,222,40,882,164,2026-04-05 22:54:52.469888,Delhi
+60,Phone,Furniture,SupplyHub,338,93,4881,190,2026-03-11 22:54:52.469891,Bangalore
+61,Watch,Furniture,SupplyHub,208,80,4476,198,2026-04-18 22:54:52.469895,Bangalore
+62,Shoes,Fashion,Global Traders,33,21,3254,88,2026-04-03 22:54:52.469898,Bangalore
+63,Shoes,Electronics,Global Traders,172,69,2663,122,2026-04-05 22:54:52.469902,Bangalore
+64,Chair,Furniture,Global Traders,92,91,643,29,2026-03-12 22:54:52.469905,Delhi
+65,Laptop,Fashion,ABC Corp,140,65,4036,127,2026-03-02 22:54:52.469909,Bangalore
+66,Phone,Furniture,Global Traders,464,60,1391,39,2026-04-17 22:54:52.469913,Delhi
+67,Chair,Furniture,SupplyHub,226,73,1474,96,2026-04-02 22:54:52.469918,Delhi
+68,Laptop,Furniture,Global Traders,294,43,2537,93,2026-04-14 22:54:52.469922,Bangalore
+69,Bag,Fashion,Global Traders,416,71,2460,183,2026-04-18 22:54:52.469925,Delhi
+70,Chair,Electronics,ABC Corp,137,49,2475,142,2026-03-27 22:54:52.469928,Mumbai
+71,Watch,Furniture,ABC Corp,354,61,771,108,2026-04-27 22:54:52.469932,Bangalore
+72,Shoes,Electronics,ABC Corp,425,63,4335,131,2026-04-14 22:54:52.469935,Bangalore
+73,Chair,Fashion,Global Traders,315,80,2654,113,2026-03-22 22:54:52.469939,Mumbai
+74,Phone,Fashion,ABC Corp,489,58,2307,46,2026-04-07 22:54:52.469942,Delhi
+75,Laptop,Fashion,Global Traders,97,62,4237,60,2026-04-03 22:54:52.469946,Delhi
+76,Chair,Electronics,ABC Corp,206,59,3618,106,2026-04-07 22:54:52.469949,Bangalore
+77,Shoes,Electronics,SupplyHub,431,89,4435,172,2026-04-24 22:54:52.469953,Mumbai
+78,Watch,Furniture,SupplyHub,34,38,1665,130,2026-04-23 22:54:52.469956,Delhi
+79,Chair,Fashion,Global Traders,295,37,2618,20,2026-04-18 22:54:52.469960,Bangalore
+80,Laptop,Electronics,SupplyHub,392,35,2614,72,2026-04-04 22:54:52.469963,Bangalore
+81,Bag,Furniture,ABC Corp,240,79,2704,115,2026-04-07 22:54:52.469967,Mumbai
+82,Laptop,Electronics,Global Traders,90,52,971,169,2026-03-26 22:54:52.469970,Bangalore
+83,Bag,Furniture,Global Traders,108,72,1035,89,2026-04-24 22:54:52.469974,Delhi
+84,Bag,Fashion,SupplyHub,308,56,956,33,2026-04-15 22:54:52.469977,Mumbai
+85,Laptop,Electronics,Global Traders,495,83,4749,29,2026-03-07 22:54:52.469981,Delhi
+86,Watch,Electronics,Global Traders,286,80,3543,136,2026-04-21 22:54:52.469984,Bangalore
+87,Bag,Furniture,ABC Corp,138,78,981,115,2026-03-11 22:54:52.469988,Bangalore
+88,Shoes,Fashion,ABC Corp,275,56,1163,52,2026-03-13 22:54:52.469991,Bangalore
+89,Chair,Fashion,Global Traders,15,25,4018,102,2026-04-03 22:54:52.469995,Mumbai
+90,Watch,Fashion,ABC Corp,329,82,2601,62,2026-04-17 22:54:52.469998,Bangalore
+91,Bag,Furniture,SupplyHub,472,95,3173,17,2026-04-14 22:54:52.470001,Bangalore
+92,Laptop,Fashion,SupplyHub,181,32,2483,50,2026-04-13 22:54:52.470005,Mumbai
+93,Phone,Furniture,SupplyHub,258,51,3245,116,2026-03-12 22:54:52.470008,Mumbai
+94,Chair,Furniture,SupplyHub,71,73,1384,178,2026-02-28 22:54:52.470012,Bangalore
+95,Laptop,Electronics,Global Traders,20,23,1111,39,2026-03-29 22:54:52.470015,Bangalore
+96,Bag,Electronics,SupplyHub,178,67,2239,142,2026-03-09 22:54:52.470019,Bangalore
+97,Bag,Furniture,ABC Corp,19,22,700,148,2026-04-08 22:54:52.470022,Bangalore
+98,Phone,Furniture,ABC Corp,136,80,2188,167,2026-03-12 22:54:52.470026,Bangalore
+99,Bag,Fashion,Global Traders,62,89,1051,101,2026-03-13 22:54:52.470029,Delhi
+100,Watch,Fashion,ABC Corp,175,79,3592,74,2026-03-21 22:54:52.470034,Mumbai
+101,Shoes,Electronics,Global Traders,248,50,4455,59,2026-04-13 22:54:52.470038,Mumbai
+102,Watch,Furniture,SupplyHub,444,91,3501,33,2026-03-05 22:54:52.470042,Bangalore
+103,Phone,Electronics,ABC Corp,152,30,4374,40,2026-04-12 22:54:52.470046,Bangalore
+104,Watch,Fashion,SupplyHub,71,77,2830,187,2026-04-26 22:54:52.470049,Mumbai
+105,Bag,Furniture,SupplyHub,36,55,4313,103,2026-04-06 22:54:52.470052,Bangalore
+106,Laptop,Furniture,Global Traders,90,69,1721,32,2026-04-15 22:54:52.470056,Bangalore
+107,Watch,Furniture,ABC Corp,438,25,1546,166,2026-04-25 22:54:52.470059,Delhi
+108,Bag,Electronics,Global Traders,488,69,4414,175,2026-04-25 22:54:52.470063,Bangalore
+109,Bag,Fashion,Global Traders,61,72,861,87,2026-03-12 22:54:52.470067,Delhi
+110,Bag,Furniture,Global Traders,222,66,3770,55,2026-03-11 22:54:52.470070,Delhi
+111,Laptop,Electronics,ABC Corp,310,94,2042,52,2026-04-04 22:54:52.470074,Bangalore
+112,Watch,Furniture,ABC Corp,19,76,563,134,2026-03-07 22:54:52.470077,Mumbai
+113,Chair,Electronics,SupplyHub,258,52,2980,133,2026-03-17 22:54:52.470081,Mumbai
+114,Bag,Fashion,Global Traders,110,38,3726,155,2026-04-10 22:54:52.470084,Mumbai
+115,Laptop,Furniture,ABC Corp,207,30,3903,19,2026-03-13 22:54:52.470088,Delhi
+116,Phone,Furniture,Global Traders,459,65,1196,22,2026-04-06 22:54:52.470091,Bangalore
+117,Laptop,Electronics,ABC Corp,149,23,983,44,2026-03-27 22:54:52.470095,Bangalore
+118,Phone,Furniture,Global Traders,342,89,3480,37,2026-03-24 22:54:52.470098,Delhi
+119,Phone,Electronics,SupplyHub,149,76,1193,158,2026-03-28 22:54:52.470102,Mumbai
+120,Phone,Furniture,ABC Corp,412,84,1785,131,2026-03-22 22:54:52.470105,Delhi
+121,Bag,Electronics,Global Traders,142,31,3699,92,2026-03-25 22:54:52.470108,Delhi
+122,Watch,Electronics,ABC Corp,363,43,2488,23,2026-04-07 22:54:52.470112,Delhi
+123,Phone,Electronics,Global Traders,313,80,1712,113,2026-04-26 22:54:52.470115,Bangalore
+124,Phone,Furniture,ABC Corp,283,67,1721,153,2026-03-21 22:54:52.470119,Mumbai
+125,Chair,Fashion,Global Traders,446,85,2529,137,2026-03-24 22:54:52.470122,Delhi
+126,Shoes,Fashion,SupplyHub,190,44,3148,110,2026-03-01 22:54:52.470126,Bangalore
+127,Phone,Electronics,SupplyHub,144,61,2906,80,2026-04-14 22:54:52.470129,Delhi
+128,Chair,Fashion,SupplyHub,76,84,1013,83,2026-04-09 22:54:52.470133,Delhi
+129,Chair,Fashion,ABC Corp,188,70,862,56,2026-04-04 22:54:52.470136,Mumbai
+130,Watch,Electronics,Global Traders,85,70,4318,182,2026-04-27 22:54:52.470140,Mumbai
+131,Watch,Electronics,SupplyHub,228,30,4890,164,2026-03-12 22:54:52.470143,Delhi
+132,Chair,Fashion,ABC Corp,169,35,1254,172,2026-04-12 22:54:52.470146,Delhi
+133,Watch,Electronics,SupplyHub,34,95,4884,129,2026-04-21 22:54:52.470150,Delhi
+134,Shoes,Electronics,SupplyHub,262,82,917,55,2026-04-28 22:54:52.470153,Bangalore
+135,Laptop,Fashion,SupplyHub,294,82,1264,121,2026-03-12 22:54:52.470157,Delhi
+136,Shoes,Electronics,ABC Corp,170,61,4815,195,2026-03-13 22:54:52.470160,Mumbai
+137,Watch,Furniture,ABC Corp,120,28,4915,119,2026-03-28 22:54:52.470164,Delhi
+138,Chair,Fashion,ABC Corp,384,91,2975,168,2026-04-12 22:54:52.470167,Delhi
+139,Chair,Fashion,SupplyHub,96,62,4624,106,2026-03-10 22:54:52.470171,Mumbai
+140,Watch,Fashion,ABC Corp,474,84,2707,72,2026-03-13 22:54:52.470174,Delhi
+141,Laptop,Electronics,SupplyHub,359,76,1255,60,2026-03-09 22:54:52.470177,Delhi
+142,Bag,Furniture,SupplyHub,277,54,3021,88,2026-03-05 22:54:52.470181,Delhi
+143,Shoes,Electronics,Global Traders,485,40,1190,147,2026-03-08 22:54:52.470184,Bangalore
+144,Phone,Electronics,Global Traders,163,35,2747,104,2026-03-20 22:54:52.470188,Bangalore
+145,Laptop,Electronics,Global Traders,129,56,2619,54,2026-04-27 22:54:52.470193,Mumbai
+146,Bag,Electronics,ABC Corp,337,91,1515,174,2026-03-20 22:54:52.470196,Delhi
+147,Watch,Furniture,SupplyHub,491,46,2237,162,2026-04-14 22:54:52.470200,Bangalore
+148,Bag,Electronics,Global Traders,247,74,2301,141,2026-04-25 22:54:52.470203,Bangalore
+149,Phone,Fashion,SupplyHub,85,83,4362,159,2026-03-27 22:54:52.470206,Delhi
+150,Phone,Fashion,SupplyHub,96,51,4862,149,2026-04-28 22:54:52.470210,Bangalore
+151,Bag,Electronics,SupplyHub,246,69,3431,37,2026-04-05 22:54:52.470213,Bangalore
+152,Watch,Electronics,Global Traders,165,20,3928,91,2026-04-13 22:54:52.470217,Delhi
+153,Bag,Electronics,SupplyHub,282,94,4019,80,2026-03-19 22:54:52.470220,Bangalore
+154,Shoes,Fashion,Global Traders,283,30,3967,133,2026-04-10 22:54:52.470224,Mumbai
+155,Laptop,Fashion,ABC Corp,345,41,2241,36,2026-03-21 22:54:52.470228,Mumbai
+156,Shoes,Fashion,Global Traders,477,23,4037,189,2026-03-04 22:54:52.470232,Delhi
+157,Phone,Furniture,SupplyHub,297,77,617,122,2026-03-11 22:54:52.470235,Mumbai
+158,Phone,Furniture,SupplyHub,53,28,4991,151,2026-03-07 22:54:52.470238,Mumbai
+159,Shoes,Furniture,Global Traders,298,30,869,126,2026-04-11 22:54:52.470242,Delhi
+160,Shoes,Furniture,ABC Corp,491,46,632,193,2026-03-24 22:54:52.470246,Mumbai
+161,Phone,Electronics,ABC Corp,145,42,3928,169,2026-04-13 22:54:52.470249,Mumbai
+162,Bag,Electronics,SupplyHub,155,66,1981,52,2026-04-11 22:54:52.470252,Delhi
+163,Watch,Fashion,ABC Corp,110,27,3086,129,2026-04-16 22:54:52.470256,Bangalore
+164,Shoes,Electronics,ABC Corp,424,41,3547,63,2026-03-03 22:54:52.470259,Mumbai
+165,Watch,Fashion,ABC Corp,235,100,3229,68,2026-03-19 22:54:52.470263,Bangalore
+166,Shoes,Electronics,ABC Corp,5,95,1298,172,2026-04-14 22:54:52.470266,Bangalore
+167,Shoes,Electronics,Global Traders,50,70,1652,84,2026-03-23 22:54:52.470270,Mumbai
+168,Shoes,Fashion,SupplyHub,64,46,2565,109,2026-03-22 22:54:52.470273,Delhi
+169,Chair,Furniture,ABC Corp,128,42,3051,194,2026-03-16 22:54:52.470277,Mumbai
+170,Watch,Furniture,SupplyHub,66,51,1454,19,2026-03-19 22:54:52.470280,Bangalore
+171,Laptop,Electronics,SupplyHub,471,76,1497,136,2026-03-10 22:54:52.470283,Mumbai
+172,Watch,Fashion,Global Traders,32,45,3178,171,2026-03-08 22:54:52.470287,Mumbai
+173,Laptop,Furniture,SupplyHub,368,87,3774,190,2026-03-31 22:54:52.470290,Delhi
+174,Watch,Fashion,ABC Corp,325,79,4301,174,2026-03-13 22:54:52.470294,Mumbai
+175,Bag,Furniture,ABC Corp,465,37,3364,167,2026-04-27 22:54:52.470297,Mumbai
+176,Watch,Fashion,SupplyHub,138,28,4442,76,2026-03-20 22:54:52.470301,Mumbai
+177,Bag,Furniture,SupplyHub,108,79,1993,19,2026-03-07 22:54:52.470304,Bangalore
+178,Bag,Fashion,ABC Corp,275,76,2764,92,2026-03-27 22:54:52.470308,Delhi
+179,Shoes,Furniture,SupplyHub,227,67,2281,150,2026-03-28 22:54:52.470311,Mumbai
+180,Shoes,Furniture,Global Traders,256,90,1791,19,2026-03-05 22:54:52.470315,Mumbai
+181,Bag,Electronics,ABC Corp,130,58,3009,42,2026-04-03 22:54:52.470319,Mumbai
+182,Watch,Fashion,SupplyHub,110,100,1173,84,2026-04-19 22:54:52.470322,Delhi
+183,Chair,Electronics,SupplyHub,177,58,626,125,2026-03-12 22:54:52.470326,Mumbai
+184,Laptop,Fashion,SupplyHub,419,71,3106,52,2026-03-22 22:54:52.470329,Bangalore
+185,Shoes,Furniture,SupplyHub,445,34,758,173,2026-03-04 22:54:52.470333,Delhi
+186,Watch,Fashion,ABC Corp,461,56,3207,102,2026-04-08 22:54:52.470336,Delhi
+187,Chair,Fashion,ABC Corp,451,76,1551,129,2026-04-10 22:54:52.470340,Bangalore
+188,Bag,Electronics,ABC Corp,400,27,584,94,2026-03-06 22:54:52.470344,Delhi
+189,Phone,Electronics,SupplyHub,340,54,3791,45,2026-03-25 22:54:52.470347,Mumbai
+190,Watch,Electronics,SupplyHub,480,53,3591,75,2026-04-21 22:54:52.470351,Delhi
+191,Shoes,Furniture,ABC Corp,91,38,2538,70,2026-03-05 22:54:52.470354,Mumbai
+192,Phone,Furniture,Global Traders,392,35,2586,149,2026-04-22 22:54:52.470357,Delhi
+193,Phone,Fashion,ABC Corp,58,27,4252,141,2026-03-10 22:54:52.470361,Delhi
+194,Phone,Fashion,ABC Corp,472,88,1596,164,2026-04-01 22:54:52.470364,Mumbai
+195,Watch,Furniture,Global Traders,115,73,1560,123,2026-03-29 22:54:52.470368,Mumbai
+196,Shoes,Furniture,ABC Corp,495,98,4836,196,2026-04-23 22:54:52.470371,Delhi
+197,Watch,Electronics,ABC Corp,68,70,4772,109,2026-04-17 22:54:52.470374,Delhi
+198,Chair,Electronics,SupplyHub,41,33,3537,117,2026-04-21 22:54:52.470378,Delhi
+199,Shoes,Fashion,Global Traders,355,52,1583,164,2026-04-07 22:54:52.470381,Delhi
+200,Bag,Furniture,SupplyHub,329,90,926,31,2026-03-07 22:54:52.470385,Bangalore
+201,Shoes,Electronics,Global Traders,107,91,3653,85,2026-04-05 22:54:52.470388,Mumbai
+202,Shoes,Electronics,Global Traders,391,32,2791,189,2026-04-18 22:54:52.470392,Bangalore
+203,Phone,Electronics,ABC Corp,322,34,2109,68,2026-03-28 22:54:52.470395,Mumbai
+204,Chair,Furniture,ABC Corp,456,51,4598,56,2026-04-25 22:54:52.470399,Delhi
+205,Bag,Fashion,Global Traders,131,60,2522,44,2026-04-23 22:54:52.470403,Delhi
+206,Chair,Fashion,SupplyHub,119,75,3104,87,2026-04-12 22:54:52.470406,Bangalore
+207,Phone,Fashion,SupplyHub,115,62,4572,64,2026-04-22 22:54:52.470410,Mumbai
+208,Laptop,Electronics,ABC Corp,91,25,1085,61,2026-03-01 22:54:52.470413,Mumbai
+209,Chair,Fashion,Global Traders,167,44,936,56,2026-03-18 22:54:52.470417,Delhi
+210,Bag,Fashion,Global Traders,500,62,3301,168,2026-03-30 22:54:52.470420,Mumbai
+211,Bag,Fashion,ABC Corp,483,26,4009,142,2026-03-18 22:54:52.470423,Bangalore
+212,Laptop,Electronics,Global Traders,443,91,1227,160,2026-04-09 22:54:52.470427,Bangalore
+213,Phone,Furniture,Global Traders,420,62,1921,27,2026-03-02 22:54:52.470430,Bangalore
+214,Watch,Furniture,Global Traders,463,76,4232,136,2026-03-31 22:54:52.470434,Mumbai
+215,Shoes,Furniture,Global Traders,461,81,3684,23,2026-04-26 22:54:52.470437,Delhi
+216,Shoes,Electronics,SupplyHub,408,100,4140,21,2026-03-12 22:54:52.470440,Bangalore
+217,Chair,Fashion,ABC Corp,171,83,4273,166,2026-04-19 22:54:52.470443,Bangalore
+218,Shoes,Electronics,Global Traders,221,42,994,65,2026-03-08 22:54:52.470447,Delhi
+219,Phone,Fashion,SupplyHub,244,64,955,19,2026-04-28 22:54:52.470450,Bangalore
+220,Phone,Electronics,SupplyHub,131,99,1370,109,2026-04-20 22:54:52.470454,Bangalore
+221,Laptop,Electronics,Global Traders,202,43,2599,98,2026-04-03 22:54:52.470457,Mumbai
+222,Bag,Fashion,ABC Corp,360,33,3890,51,2026-04-05 22:54:52.470461,Bangalore
+223,Chair,Electronics,SupplyHub,399,61,2126,111,2026-03-21 22:54:52.470466,Delhi
+224,Chair,Electronics,Global Traders,261,89,4429,79,2026-04-27 22:54:52.470469,Delhi
+225,Bag,Electronics,SupplyHub,23,51,3833,162,2026-04-13 22:54:52.470473,Bangalore
+226,Watch,Fashion,Global Traders,473,40,4888,111,2026-04-16 22:54:52.470476,Mumbai
+227,Bag,Fashion,SupplyHub,481,26,716,52,2026-04-11 22:54:52.470480,Delhi
+228,Watch,Electronics,ABC Corp,77,57,2011,113,2026-03-06 22:54:52.470483,Delhi
+229,Bag,Furniture,SupplyHub,234,86,1381,155,2026-03-23 22:54:52.470487,Mumbai
+230,Bag,Electronics,ABC Corp,456,74,4632,63,2026-04-15 22:54:52.470490,Delhi
+231,Shoes,Fashion,ABC Corp,412,83,857,32,2026-04-14 22:54:52.470493,Delhi
+232,Watch,Furniture,ABC Corp,236,77,1452,88,2026-04-19 22:54:52.470497,Mumbai
+233,Watch,Electronics,SupplyHub,71,72,1650,135,2026-03-25 22:54:52.470500,Mumbai
+234,Chair,Fashion,ABC Corp,142,57,1108,138,2026-04-14 22:54:52.470504,Bangalore
+235,Phone,Electronics,ABC Corp,498,93,4620,125,2026-03-23 22:54:52.470507,Bangalore
+236,Bag,Electronics,ABC Corp,124,81,4870,56,2026-03-17 22:54:52.470510,Bangalore
+237,Phone,Furniture,Global Traders,418,29,3976,150,2026-04-10 22:54:52.470514,Delhi
+238,Laptop,Electronics,Global Traders,269,38,2597,196,2026-03-13 22:54:52.470518,Delhi
+239,Laptop,Fashion,Global Traders,224,29,1637,155,2026-03-01 22:54:52.470521,Delhi
+240,Phone,Furniture,Global Traders,301,93,903,53,2026-03-03 22:54:52.470525,Mumbai
+241,Watch,Fashion,ABC Corp,324,48,766,188,2026-03-05 22:54:52.470528,Mumbai
+242,Shoes,Fashion,Global Traders,56,27,2977,195,2026-04-20 22:54:52.470531,Bangalore
+243,Watch,Furniture,SupplyHub,114,40,2652,52,2026-04-25 22:54:52.470535,Delhi
+244,Watch,Furniture,SupplyHub,309,62,1762,62,2026-03-20 22:54:52.470539,Bangalore
+245,Chair,Electronics,Global Traders,456,43,961,43,2026-04-25 22:54:52.470542,Delhi
+246,Shoes,Electronics,ABC Corp,73,91,4114,139,2026-03-30 22:54:52.470545,Delhi
+247,Laptop,Fashion,SupplyHub,204,89,734,21,2026-04-13 22:54:52.470549,Bangalore
+248,Shoes,Furniture,ABC Corp,408,97,2125,145,2026-04-17 22:54:52.470553,Bangalore
+249,Shoes,Electronics,ABC Corp,184,93,2210,44,2026-03-01 22:54:52.470556,Bangalore
+250,Watch,Electronics,SupplyHub,0,45,2727,194,2026-04-18 22:54:52.470560,Mumbai
+251,Chair,Electronics,Global Traders,449,79,3608,178,2026-03-21 22:54:52.470563,Mumbai
+252,Phone,Furniture,ABC Corp,80,38,1339,76,2026-04-25 22:54:52.470566,Delhi
+253,Laptop,Electronics,SupplyHub,337,93,3809,55,2026-04-16 22:54:52.470570,Delhi
+254,Chair,Fashion,Global Traders,265,60,2056,178,2026-02-28 22:54:52.470573,Bangalore
+255,Bag,Electronics,ABC Corp,141,70,3101,130,2026-04-17 22:54:52.470577,Mumbai
+256,Bag,Electronics,Global Traders,491,97,3580,47,2026-03-03 22:54:52.470580,Bangalore
+257,Chair,Fashion,ABC Corp,326,98,4610,84,2026-04-05 22:54:52.470584,Delhi
+258,Watch,Furniture,Global Traders,11,24,4750,167,2026-03-16 22:54:52.470588,Delhi
+259,Laptop,Fashion,Global Traders,16,87,645,51,2026-03-10 22:54:52.470594,Mumbai
+260,Chair,Furniture,SupplyHub,1,54,3957,61,2026-03-13 22:54:52.470598,Bangalore
+261,Phone,Furniture,ABC Corp,258,44,1758,136,2026-04-03 22:54:52.470602,Mumbai
+262,Watch,Electronics,ABC Corp,331,39,4966,86,2026-04-04 22:54:52.470605,Delhi
+263,Bag,Furniture,Global Traders,379,22,1073,180,2026-03-20 22:54:52.470609,Delhi
+264,Shoes,Furniture,ABC Corp,301,33,2473,78,2026-03-13 22:54:52.470612,Mumbai
+265,Watch,Fashion,ABC Corp,288,53,818,151,2026-03-20 22:54:52.470615,Mumbai
+266,Shoes,Fashion,SupplyHub,442,96,662,138,2026-04-15 22:54:52.470619,Bangalore
+267,Shoes,Furniture,ABC Corp,200,99,604,176,2026-04-24 22:54:52.470622,Bangalore
+268,Phone,Fashion,Global Traders,54,45,4281,147,2026-04-06 22:54:52.470626,Delhi
+269,Shoes,Furniture,SupplyHub,434,68,4348,103,2026-04-07 22:54:52.470629,Bangalore
+270,Shoes,Furniture,ABC Corp,14,32,3846,62,2026-04-03 22:54:52.470633,Mumbai
+271,Watch,Furniture,Global Traders,443,95,2521,190,2026-04-20 22:54:52.470636,Delhi
+272,Chair,Furniture,Global Traders,286,87,1814,166,2026-04-27 22:54:52.470640,Bangalore
+273,Chair,Electronics,SupplyHub,157,59,1555,115,2026-04-15 22:54:52.470643,Mumbai
+274,Watch,Fashion,ABC Corp,311,74,2285,130,2026-04-25 22:54:52.470646,Bangalore
+275,Phone,Furniture,SupplyHub,486,67,4488,100,2026-03-16 22:54:52.470650,Mumbai
+276,Laptop,Fashion,ABC Corp,147,36,4862,94,2026-04-21 22:54:52.470653,Delhi
+277,Phone,Fashion,SupplyHub,240,30,3790,41,2026-03-20 22:54:52.470657,Bangalore
+278,Laptop,Fashion,SupplyHub,479,35,3334,154,2026-03-30 22:54:52.470660,Mumbai
+279,Shoes,Electronics,SupplyHub,235,43,3492,49,2026-03-13 22:54:52.470664,Bangalore
+280,Chair,Fashion,ABC Corp,464,40,2999,182,2026-03-29 22:54:52.470667,Mumbai
+281,Laptop,Electronics,Global Traders,396,47,3989,142,2026-04-11 22:54:52.470671,Delhi
+282,Watch,Electronics,Global Traders,268,39,4117,128,2026-03-28 22:54:52.470674,Delhi
+283,Chair,Furniture,ABC Corp,129,55,730,130,2026-03-23 22:54:52.470677,Bangalore
+284,Bag,Furniture,ABC Corp,335,71,2718,132,2026-03-27 22:54:52.470681,Mumbai
+285,Watch,Furniture,SupplyHub,136,20,3504,88,2026-03-21 22:54:52.470684,Bangalore
+286,Watch,Electronics,SupplyHub,416,31,3863,64,2026-04-07 22:54:52.470688,Delhi
+287,Shoes,Electronics,SupplyHub,311,30,3368,130,2026-04-06 22:54:52.470691,Bangalore
+288,Laptop,Furniture,ABC Corp,220,27,4440,87,2026-02-28 22:54:52.470698,Bangalore
+289,Phone,Furniture,Global Traders,59,89,1936,16,2026-04-18 22:54:52.470702,Bangalore
+290,Laptop,Electronics,ABC Corp,464,97,1306,189,2026-04-11 22:54:52.470705,Mumbai
+291,Bag,Electronics,SupplyHub,290,68,4200,125,2026-04-16 22:54:52.470709,Delhi
+292,Chair,Furniture,ABC Corp,153,66,2480,74,2026-04-23 22:54:52.470712,Mumbai
+293,Bag,Furniture,ABC Corp,3,54,3797,134,2026-04-01 22:54:52.470716,Mumbai
+294,Watch,Electronics,Global Traders,260,34,2995,36,2026-03-12 22:54:52.470719,Mumbai
+295,Bag,Electronics,Global Traders,381,25,1190,114,2026-04-22 22:54:52.470722,Bangalore
+296,Bag,Electronics,SupplyHub,442,53,2587,81,2026-04-24 22:54:52.470726,Mumbai
+297,Bag,Furniture,SupplyHub,252,81,2817,141,2026-03-04 22:54:52.470729,Delhi
+298,Shoes,Fashion,Global Traders,3,84,4631,117,2026-03-03 22:54:52.470733,Delhi
+299,Phone,Fashion,Global Traders,291,28,3961,158,2026-03-10 22:54:52.470736,Bangalore
+300,Bag,Furniture,SupplyHub,90,62,2882,196,2026-03-20 22:54:52.470740,Mumbai
+301,Laptop,Electronics,ABC Corp,195,39,2521,185,2026-04-25 22:54:52.470744,Bangalore
+302,Chair,Fashion,ABC Corp,325,23,3927,82,2026-04-09 22:54:52.470748,Delhi
+303,Chair,Electronics,ABC Corp,49,27,4477,106,2026-04-07 22:54:52.470751,Bangalore
+304,Bag,Furniture,Global Traders,24,98,4608,164,2026-03-12 22:54:52.470755,Delhi
+305,Phone,Electronics,Global Traders,16,86,3508,172,2026-03-11 22:54:52.470758,Delhi
+306,Watch,Fashion,Global Traders,408,72,2560,53,2026-04-14 22:54:52.470762,Mumbai
+307,Laptop,Furniture,SupplyHub,218,20,2041,182,2026-04-04 22:54:52.470765,Delhi
+308,Shoes,Electronics,Global Traders,16,82,2208,192,2026-04-16 22:54:52.470769,Bangalore
+309,Bag,Electronics,SupplyHub,230,23,3617,65,2026-04-27 22:54:52.470772,Mumbai
+310,Shoes,Furniture,ABC Corp,370,83,978,24,2026-04-27 22:54:52.470777,Mumbai
+311,Bag,Fashion,Global Traders,368,60,2910,82,2026-04-05 22:54:52.470780,Delhi
+312,Bag,Furniture,SupplyHub,56,54,2239,154,2026-03-07 22:54:52.470784,Mumbai
+313,Laptop,Furniture,Global Traders,250,24,1141,139,2026-03-30 22:54:52.470787,Delhi
+314,Laptop,Electronics,ABC Corp,322,43,4535,11,2026-04-03 22:54:52.470790,Bangalore
+315,Watch,Electronics,SupplyHub,273,98,2365,78,2026-04-21 22:54:52.470794,Bangalore
+316,Laptop,Fashion,ABC Corp,120,80,2287,56,2026-03-10 22:54:52.470797,Mumbai
+317,Laptop,Fashion,ABC Corp,478,91,4082,101,2026-03-16 22:54:52.470801,Mumbai
+318,Watch,Fashion,Global Traders,354,79,4346,38,2026-03-26 22:54:52.470804,Bangalore
+319,Phone,Electronics,SupplyHub,331,79,1155,126,2026-04-02 22:54:52.470808,Delhi
+320,Shoes,Fashion,SupplyHub,287,25,3459,179,2026-04-24 22:54:52.470811,Delhi
+321,Bag,Fashion,ABC Corp,45,45,2427,84,2026-03-15 22:54:52.470814,Bangalore
+322,Bag,Fashion,ABC Corp,477,87,1371,94,2026-03-14 22:54:52.470818,Mumbai
+323,Shoes,Fashion,Global Traders,473,95,3180,27,2026-04-22 22:54:52.470821,Bangalore
+324,Phone,Fashion,ABC Corp,36,24,1332,178,2026-03-30 22:54:52.470825,Mumbai
+325,Chair,Fashion,SupplyHub,18,42,2329,158,2026-03-07 22:54:52.470828,Mumbai
+326,Bag,Fashion,SupplyHub,423,38,3284,160,2026-04-15 22:54:52.470832,Mumbai
+327,Phone,Fashion,SupplyHub,92,47,1548,84,2026-04-02 22:54:52.470835,Mumbai
+328,Phone,Fashion,SupplyHub,479,77,694,195,2026-04-28 22:54:52.470839,Delhi
+329,Phone,Fashion,ABC Corp,498,69,2277,200,2026-03-15 22:54:52.470842,Bangalore
+330,Chair,Fashion,Global Traders,95,23,4174,153,2026-03-07 22:54:52.470845,Delhi
+331,Phone,Fashion,Global Traders,77,53,1378,95,2026-03-17 22:54:52.470849,Delhi
+332,Chair,Furniture,Global Traders,241,63,2585,172,2026-03-26 22:54:52.470852,Mumbai
+333,Bag,Electronics,Global Traders,476,77,2721,162,2026-03-25 22:54:52.470856,Bangalore
+334,Watch,Furniture,Global Traders,138,42,611,159,2026-04-28 22:54:52.470859,Bangalore
+335,Shoes,Furniture,SupplyHub,223,88,4480,168,2026-03-12 22:54:52.470863,Mumbai
+336,Bag,Electronics,ABC Corp,417,83,2508,99,2026-03-27 22:54:52.470866,Delhi
+337,Laptop,Electronics,Global Traders,259,43,3335,16,2026-03-16 22:54:52.470870,Mumbai
+338,Bag,Fashion,SupplyHub,449,89,3944,116,2026-03-25 22:54:52.470873,Bangalore
+339,Laptop,Fashion,Global Traders,104,64,4338,35,2026-04-08 22:54:52.470876,Bangalore
+340,Chair,Electronics,SupplyHub,366,20,1707,32,2026-03-11 22:54:52.470880,Mumbai
+341,Phone,Fashion,Global Traders,9,72,1792,94,2026-03-23 22:54:52.470883,Bangalore
+342,Shoes,Furniture,SupplyHub,101,85,709,18,2026-02-28 22:54:52.470887,Bangalore
+343,Phone,Furniture,Global Traders,158,85,1535,43,2026-03-03 22:54:52.470890,Mumbai
+344,Bag,Fashion,SupplyHub,1,79,1715,159,2026-03-12 22:54:52.470894,Mumbai
+345,Phone,Electronics,ABC Corp,97,21,2581,144,2026-04-05 22:54:52.470897,Delhi
+346,Shoes,Electronics,ABC Corp,212,88,3332,167,2026-02-28 22:54:52.470901,Mumbai
+347,Shoes,Fashion,ABC Corp,256,83,1051,75,2026-03-16 22:54:52.470904,Mumbai
+348,Phone,Fashion,Global Traders,319,59,4525,113,2026-04-01 22:54:52.470908,Mumbai
+349,Laptop,Electronics,SupplyHub,399,40,3227,126,2026-03-03 22:54:52.470912,Bangalore
+350,Watch,Furniture,Global Traders,30,54,4499,79,2026-04-21 22:54:52.470915,Delhi
+351,Bag,Furniture,Global Traders,420,45,4683,121,2026-03-30 22:54:52.470919,Delhi
+352,Bag,Electronics,ABC Corp,111,95,3243,171,2026-04-14 22:54:52.470922,Delhi
+353,Laptop,Electronics,Global Traders,431,21,4984,130,2026-04-24 22:54:52.470926,Mumbai
+354,Shoes,Furniture,ABC Corp,181,78,3566,54,2026-03-30 22:54:52.470929,Mumbai
+355,Laptop,Electronics,SupplyHub,215,48,3102,199,2026-04-04 22:54:52.470933,Mumbai
+356,Watch,Furniture,ABC Corp,492,44,3629,53,2026-03-04 22:54:52.470936,Bangalore
+357,Phone,Fashion,SupplyHub,389,66,718,94,2026-03-14 22:54:52.470940,Bangalore
+358,Phone,Electronics,Global Traders,70,65,1173,175,2026-03-29 22:54:52.470943,Mumbai
+359,Phone,Fashion,SupplyHub,441,37,2966,54,2026-03-10 22:54:52.470947,Bangalore
+360,Shoes,Electronics,ABC Corp,82,46,818,192,2026-04-17 22:54:52.470950,Mumbai
+361,Watch,Furniture,SupplyHub,225,28,4912,71,2026-04-26 22:54:52.470954,Bangalore
+362,Bag,Furniture,Global Traders,493,83,3043,114,2026-03-08 22:54:52.470958,Mumbai
+363,Bag,Electronics,SupplyHub,384,39,1444,14,2026-04-25 22:54:52.470961,Mumbai
+364,Phone,Electronics,SupplyHub,442,71,4009,168,2026-03-14 22:54:52.470965,Bangalore
+365,Chair,Electronics,ABC Corp,54,21,4678,43,2026-03-12 22:54:52.470968,Delhi
+366,Phone,Fashion,Global Traders,448,94,3725,192,2026-04-18 22:54:52.470972,Bangalore
+367,Watch,Electronics,ABC Corp,380,48,3784,186,2026-03-23 22:54:52.470977,Delhi
+368,Shoes,Electronics,ABC Corp,36,70,4429,194,2026-04-15 22:54:52.470980,Mumbai
+369,Shoes,Furniture,SupplyHub,193,69,961,48,2026-04-17 22:54:52.470984,Mumbai
+370,Bag,Furniture,SupplyHub,302,82,2756,47,2026-03-28 22:54:52.470988,Bangalore
+371,Shoes,Electronics,Global Traders,114,20,3219,158,2026-04-06 22:54:52.470991,Delhi
+372,Watch,Fashion,ABC Corp,459,50,2086,133,2026-03-19 22:54:52.470995,Bangalore
+373,Laptop,Fashion,SupplyHub,397,35,2320,29,2026-02-28 22:54:52.470998,Delhi
+374,Watch,Electronics,ABC Corp,235,66,2287,118,2026-04-12 22:54:52.471002,Bangalore
+375,Shoes,Electronics,Global Traders,421,95,1781,100,2026-03-06 22:54:52.471005,Mumbai
+376,Phone,Furniture,Global Traders,58,45,4444,149,2026-03-19 22:54:52.471009,Bangalore
+377,Bag,Furniture,SupplyHub,430,64,1215,105,2026-03-29 22:54:52.471012,Bangalore
+378,Watch,Furniture,SupplyHub,176,65,1470,107,2026-03-05 22:54:52.471016,Delhi
+379,Shoes,Electronics,SupplyHub,361,93,3952,77,2026-04-08 22:54:52.471021,Mumbai
+380,Laptop,Electronics,Global Traders,32,78,4015,55,2026-04-16 22:54:52.471024,Bangalore
+381,Watch,Furniture,SupplyHub,155,84,1278,123,2026-04-11 22:54:52.471028,Delhi
+382,Shoes,Fashion,ABC Corp,140,82,1636,92,2026-03-23 22:54:52.471031,Delhi
+383,Laptop,Fashion,ABC Corp,70,56,4131,108,2026-03-07 22:54:52.471035,Mumbai
+384,Bag,Furniture,SupplyHub,373,39,801,119,2026-03-03 22:54:52.471038,Mumbai
+385,Phone,Furniture,SupplyHub,197,87,2767,179,2026-03-06 22:54:52.471042,Bangalore
+386,Watch,Furniture,Global Traders,37,74,1254,20,2026-04-28 22:54:52.471045,Delhi
+387,Watch,Furniture,Global Traders,23,60,4227,18,2026-04-13 22:54:52.471048,Mumbai
+388,Laptop,Electronics,ABC Corp,19,45,3444,147,2026-04-13 22:54:52.471052,Bangalore
+389,Bag,Electronics,Global Traders,321,80,3943,32,2026-03-02 22:54:52.471055,Bangalore
+390,Phone,Fashion,SupplyHub,175,37,2286,42,2026-04-06 22:54:52.471059,Mumbai
+391,Shoes,Furniture,Global Traders,183,61,1835,31,2026-03-26 22:54:52.471063,Bangalore
+392,Bag,Electronics,SupplyHub,266,58,4997,128,2026-04-21 22:54:52.471066,Mumbai
+393,Bag,Furniture,Global Traders,172,48,827,164,2026-03-10 22:54:52.471070,Delhi
+394,Watch,Electronics,Global Traders,354,81,2072,158,2026-04-14 22:54:52.471073,Mumbai
+395,Watch,Electronics,ABC Corp,22,55,3980,96,2026-03-15 22:54:52.471077,Delhi
+396,Laptop,Electronics,Global Traders,66,50,4740,140,2026-04-13 22:54:52.471080,Bangalore
+397,Bag,Fashion,SupplyHub,418,70,4696,29,2026-04-17 22:54:52.471084,Bangalore
+398,Bag,Furniture,ABC Corp,379,46,780,43,2026-03-30 22:54:52.471087,Delhi
+399,Watch,Fashion,Global Traders,158,23,3648,119,2026-03-16 22:54:52.471090,Mumbai
+400,Shoes,Fashion,Global Traders,61,35,1466,28,2026-02-28 22:54:52.471094,Delhi
+401,Bag,Fashion,Global Traders,474,42,2497,78,2026-03-03 22:54:52.471097,Bangalore
+402,Laptop,Furniture,ABC Corp,362,21,3783,184,2026-03-14 22:54:52.471101,Mumbai
+403,Bag,Fashion,SupplyHub,318,25,4082,58,2026-04-20 22:54:52.471105,Bangalore
+404,Chair,Furniture,SupplyHub,487,21,4906,68,2026-04-17 22:54:52.471108,Mumbai
+405,Chair,Fashion,SupplyHub,394,62,4269,178,2026-03-06 22:54:52.471111,Mumbai
+406,Chair,Fashion,Global Traders,340,22,2665,125,2026-04-15 22:54:52.471115,Bangalore
+407,Watch,Fashion,ABC Corp,452,33,1018,140,2026-03-31 22:54:52.471118,Bangalore
+408,Phone,Electronics,ABC Corp,105,94,3128,11,2026-04-03 22:54:52.471122,Bangalore
+409,Bag,Electronics,Global Traders,279,97,2902,158,2026-04-02 22:54:52.471125,Delhi
+410,Phone,Fashion,ABC Corp,366,67,1448,41,2026-03-28 22:54:52.471129,Mumbai
+411,Bag,Electronics,SupplyHub,170,99,3796,157,2026-03-25 22:54:52.471132,Delhi
+412,Shoes,Electronics,Global Traders,319,42,2485,16,2026-04-16 22:54:52.471136,Delhi
+413,Shoes,Furniture,Global Traders,287,74,2464,13,2026-03-28 22:54:52.471139,Bangalore
+414,Bag,Furniture,Global Traders,173,58,4066,37,2026-04-12 22:54:52.471143,Mumbai
+415,Phone,Furniture,ABC Corp,185,49,4008,19,2026-04-16 22:54:52.471146,Bangalore
+416,Chair,Fashion,Global Traders,52,71,2051,56,2026-03-14 22:54:52.471150,Delhi
+417,Bag,Electronics,ABC Corp,357,39,4058,66,2026-03-23 22:54:52.471153,Mumbai
+418,Shoes,Furniture,SupplyHub,122,46,1895,188,2026-04-16 22:54:52.471157,Bangalore
+419,Laptop,Electronics,Global Traders,430,75,1891,22,2026-04-11 22:54:52.471160,Bangalore
+420,Watch,Furniture,SupplyHub,487,82,3723,19,2026-04-11 22:54:52.471163,Mumbai
+421,Bag,Electronics,Global Traders,286,25,1388,39,2026-03-10 22:54:52.471167,Delhi
+422,Chair,Electronics,SupplyHub,79,61,4373,74,2026-04-24 22:54:52.471170,Delhi
+423,Shoes,Furniture,ABC Corp,273,72,4687,112,2026-04-17 22:54:52.471174,Mumbai
+424,Chair,Fashion,ABC Corp,382,84,2897,54,2026-04-24 22:54:52.471177,Mumbai
+425,Phone,Electronics,SupplyHub,398,90,4318,60,2026-03-20 22:54:52.471181,Mumbai
+426,Laptop,Electronics,Global Traders,162,97,4941,160,2026-03-14 22:54:52.471184,Mumbai
+427,Chair,Electronics,ABC Corp,441,58,4809,183,2026-03-10 22:54:52.471188,Bangalore
+428,Shoes,Fashion,Global Traders,28,65,1589,139,2026-03-20 22:54:52.471191,Delhi
+429,Shoes,Electronics,SupplyHub,221,49,829,159,2026-02-28 22:54:52.471194,Bangalore
+430,Shoes,Fashion,SupplyHub,416,36,900,200,2026-04-17 22:54:52.471198,Mumbai
+431,Laptop,Furniture,SupplyHub,88,96,3497,172,2026-03-23 22:54:52.471201,Delhi
+432,Shoes,Fashion,Global Traders,15,51,3199,169,2026-03-22 22:54:52.471205,Bangalore
+433,Watch,Electronics,Global Traders,326,80,1291,158,2026-04-26 22:54:52.471208,Delhi
+434,Watch,Electronics,SupplyHub,500,68,2858,133,2026-03-01 22:54:52.471212,Delhi
+435,Chair,Furniture,Global Traders,151,29,539,132,2026-04-10 22:54:52.471215,Bangalore
+436,Shoes,Fashion,Global Traders,284,100,3306,16,2026-02-28 22:54:52.471219,Delhi
+437,Watch,Electronics,ABC Corp,483,42,4352,196,2026-03-27 22:54:52.471222,Bangalore
+438,Bag,Fashion,SupplyHub,274,35,1836,146,2026-04-11 22:54:52.471225,Mumbai
+439,Phone,Fashion,SupplyHub,334,71,505,43,2026-03-08 22:54:52.471229,Mumbai
+440,Phone,Fashion,ABC Corp,167,29,880,41,2026-03-05 22:54:52.471232,Mumbai
+441,Phone,Electronics,SupplyHub,431,60,1044,73,2026-03-07 22:54:52.471236,Delhi
+442,Shoes,Fashion,Global Traders,437,22,4782,177,2026-04-06 22:54:52.471240,Mumbai
+443,Watch,Fashion,ABC Corp,331,27,3686,76,2026-03-05 22:54:52.471243,Bangalore
+444,Chair,Fashion,ABC Corp,449,93,4076,115,2026-03-02 22:54:52.471247,Delhi
+445,Laptop,Furniture,Global Traders,115,68,1453,87,2026-03-08 22:54:52.471250,Bangalore
+446,Shoes,Furniture,ABC Corp,268,20,2248,19,2026-03-27 22:54:52.471253,Bangalore
+447,Chair,Electronics,ABC Corp,373,94,1293,42,2026-03-13 22:54:52.471257,Bangalore
+448,Laptop,Furniture,Global Traders,248,59,1959,172,2026-04-14 22:54:52.471260,Bangalore
+449,Laptop,Electronics,SupplyHub,14,78,1740,153,2026-04-12 22:54:52.471264,Bangalore
+450,Watch,Fashion,Global Traders,178,41,625,95,2026-04-06 22:54:52.471267,Mumbai
+451,Bag,Furniture,SupplyHub,283,42,583,149,2026-04-14 22:54:52.471271,Mumbai
+452,Shoes,Furniture,SupplyHub,257,87,3248,122,2026-03-15 22:54:52.471274,Bangalore
+453,Shoes,Fashion,Global Traders,104,75,3570,133,2026-04-14 22:54:52.471278,Bangalore
+454,Shoes,Furniture,Global Traders,382,48,3973,200,2026-03-08 22:54:52.471281,Delhi
+455,Bag,Fashion,ABC Corp,331,73,1990,80,2026-03-04 22:54:52.471285,Mumbai
+456,Shoes,Electronics,ABC Corp,205,44,2253,196,2026-03-31 22:54:52.471288,Delhi
+457,Watch,Fashion,Global Traders,380,31,1385,49,2026-03-24 22:54:52.471293,Delhi
+458,Chair,Fashion,ABC Corp,485,90,2201,193,2026-03-19 22:54:52.471296,Mumbai
+459,Laptop,Electronics,Global Traders,429,26,2347,18,2026-04-25 22:54:52.471300,Bangalore
+460,Chair,Fashion,ABC Corp,9,83,4871,96,2026-03-05 22:54:52.471304,Mumbai
+461,Bag,Furniture,ABC Corp,417,55,1879,116,2026-04-02 22:54:52.471307,Mumbai
+462,Watch,Electronics,Global Traders,36,95,1142,95,2026-03-26 22:54:52.471311,Mumbai
+463,Phone,Electronics,ABC Corp,254,77,3936,93,2026-04-11 22:54:52.471315,Delhi
+464,Bag,Electronics,SupplyHub,6,28,556,136,2026-03-05 22:54:52.471318,Mumbai
+465,Bag,Electronics,SupplyHub,139,87,3410,157,2026-03-31 22:54:52.471322,Bangalore
+466,Bag,Fashion,Global Traders,490,67,2294,146,2026-03-03 22:54:52.471325,Bangalore
+467,Chair,Furniture,ABC Corp,302,32,3647,68,2026-04-22 22:54:52.471328,Bangalore
+468,Phone,Electronics,SupplyHub,37,99,1355,104,2026-03-01 22:54:52.471332,Delhi
+469,Watch,Furniture,ABC Corp,275,81,1473,185,2026-03-17 22:54:52.471336,Mumbai
+470,Laptop,Furniture,Global Traders,437,65,3136,155,2026-03-19 22:54:52.471339,Bangalore
+471,Watch,Furniture,Global Traders,266,46,1331,144,2026-04-19 22:54:52.471342,Bangalore
+472,Shoes,Fashion,ABC Corp,113,36,2305,45,2026-04-02 22:54:52.471346,Bangalore
+473,Shoes,Fashion,SupplyHub,36,71,2434,63,2026-03-10 22:54:52.471349,Bangalore
+474,Bag,Electronics,ABC Corp,79,54,2718,66,2026-04-13 22:54:52.471353,Bangalore
+475,Laptop,Furniture,ABC Corp,41,22,2901,94,2026-03-25 22:54:52.471356,Mumbai
+476,Watch,Fashion,ABC Corp,362,27,3182,61,2026-04-06 22:54:52.471360,Delhi
+477,Bag,Fashion,Global Traders,298,50,3509,150,2026-04-04 22:54:52.471363,Mumbai
+478,Phone,Electronics,ABC Corp,225,87,3044,59,2026-04-28 22:54:52.471366,Bangalore
+479,Chair,Furniture,SupplyHub,77,28,4051,68,2026-04-28 22:54:52.471370,Bangalore
+480,Chair,Electronics,Global Traders,13,82,2217,196,2026-03-22 22:54:52.471373,Mumbai
+481,Phone,Furniture,ABC Corp,84,43,2438,86,2026-04-13 22:54:52.471377,Bangalore
+482,Shoes,Electronics,SupplyHub,335,86,4510,77,2026-04-07 22:54:52.471380,Mumbai
+483,Bag,Fashion,SupplyHub,19,64,2745,182,2026-03-11 22:54:52.471384,Bangalore
+484,Watch,Electronics,ABC Corp,216,53,3462,101,2026-03-07 22:54:52.471387,Mumbai
+485,Phone,Furniture,SupplyHub,67,71,4810,34,2026-03-17 22:54:52.471391,Delhi
+486,Shoes,Electronics,Global Traders,457,57,1801,10,2026-03-10 22:54:52.471394,Mumbai
+487,Shoes,Electronics,SupplyHub,400,48,685,177,2026-04-15 22:54:52.471398,Mumbai
+488,Phone,Furniture,ABC Corp,283,71,2095,143,2026-03-28 22:54:52.471401,Mumbai
+489,Chair,Electronics,Global Traders,187,36,2872,54,2026-03-26 22:54:52.471405,Bangalore
+490,Watch,Electronics,ABC Corp,157,80,4929,17,2026-04-06 22:54:52.471409,Mumbai
+491,Bag,Furniture,ABC Corp,19,65,4709,122,2026-03-31 22:54:52.471412,Bangalore
+492,Phone,Fashion,SupplyHub,339,57,2305,167,2026-04-06 22:54:52.471416,Delhi
+493,Laptop,Electronics,ABC Corp,83,67,888,200,2026-03-01 22:54:52.471419,Delhi
+494,Chair,Fashion,ABC Corp,275,65,4234,134,2026-04-19 22:54:52.471422,Bangalore
+495,Watch,Fashion,ABC Corp,230,20,2651,18,2026-03-24 22:54:52.471426,Delhi
+496,Shoes,Furniture,Global Traders,387,68,3953,72,2026-04-10 22:54:52.471429,Bangalore
+497,Shoes,Fashion,SupplyHub,435,21,4091,196,2026-03-13 22:54:52.471433,Bangalore
+498,Phone,Furniture,ABC Corp,488,36,2473,69,2026-03-14 22:54:52.471436,Mumbai
+499,Chair,Electronics,SupplyHub,319,75,4187,113,2026-03-03 22:54:52.471440,Delhi
+500,Chair,Furniture,SupplyHub,329,64,4177,173,2026-03-20 22:54:52.471443,Delhi
+501,Phone,Electronics,Global Traders,264,42,3080,187,2026-03-09 22:54:52.471446,Bangalore
+502,Bag,Electronics,Global Traders,129,87,2498,176,2026-03-28 22:54:52.471450,Bangalore
+503,Shoes,Furniture,SupplyHub,308,32,4214,43,2026-04-14 22:54:52.471453,Bangalore
+504,Watch,Fashion,Global Traders,210,50,1239,29,2026-03-11 22:54:52.471457,Mumbai
+505,Phone,Fashion,Global Traders,200,61,1280,139,2026-03-16 22:54:52.471460,Bangalore
+506,Bag,Furniture,ABC Corp,334,91,2565,152,2026-03-02 22:54:52.471464,Delhi
+507,Bag,Electronics,ABC Corp,259,22,1929,29,2026-03-30 22:54:52.471467,Mumbai
+508,Laptop,Electronics,ABC Corp,106,55,2049,188,2026-03-23 22:54:52.471470,Bangalore
+509,Laptop,Furniture,Global Traders,355,70,4930,94,2026-04-02 22:54:52.471474,Bangalore
+510,Laptop,Electronics,ABC Corp,490,74,1731,119,2026-03-15 22:54:52.471477,Delhi
+511,Watch,Furniture,Global Traders,429,68,3581,111,2026-04-06 22:54:52.471481,Delhi
+512,Bag,Electronics,ABC Corp,43,76,4794,168,2026-04-27 22:54:52.471484,Bangalore
+513,Laptop,Electronics,ABC Corp,382,68,4992,75,2026-04-03 22:54:52.471488,Bangalore
+514,Watch,Furniture,SupplyHub,317,73,2815,181,2026-03-29 22:54:52.471491,Delhi
+515,Chair,Fashion,ABC Corp,81,65,2624,169,2026-04-01 22:54:52.471494,Delhi
+516,Bag,Fashion,ABC Corp,262,56,792,163,2026-03-23 22:54:52.471498,Bangalore
+517,Phone,Fashion,Global Traders,448,31,3621,186,2026-03-04 22:54:52.471502,Bangalore
+518,Bag,Electronics,SupplyHub,281,28,1966,102,2026-04-13 22:54:52.471505,Delhi
+519,Laptop,Furniture,Global Traders,314,85,2824,97,2026-04-04 22:54:52.471509,Bangalore
+520,Watch,Furniture,SupplyHub,208,45,1163,69,2026-04-28 22:54:52.471512,Delhi
+521,Shoes,Fashion,ABC Corp,265,91,3250,121,2026-03-17 22:54:52.471516,Mumbai
+522,Phone,Electronics,ABC Corp,433,26,3216,132,2026-04-13 22:54:52.471519,Bangalore
+523,Phone,Furniture,Global Traders,394,89,3871,166,2026-03-21 22:54:52.471523,Delhi
+524,Chair,Furniture,ABC Corp,401,71,1392,118,2026-03-21 22:54:52.471526,Mumbai
+525,Laptop,Furniture,ABC Corp,292,55,1949,183,2026-04-07 22:54:52.471529,Bangalore
+526,Watch,Furniture,ABC Corp,476,28,4187,52,2026-03-03 22:54:52.471533,Mumbai
+527,Shoes,Fashion,SupplyHub,77,55,1020,143,2026-04-15 22:54:52.471536,Delhi
+528,Bag,Fashion,Global Traders,398,74,577,44,2026-04-21 22:54:52.471540,Bangalore
+529,Bag,Electronics,ABC Corp,99,46,1811,59,2026-04-15 22:54:52.471543,Mumbai
+530,Chair,Fashion,SupplyHub,348,40,2206,65,2026-04-26 22:54:52.471547,Mumbai
+531,Laptop,Fashion,Global Traders,186,41,2627,108,2026-03-18 22:54:52.471550,Bangalore
+532,Chair,Electronics,SupplyHub,66,84,4061,43,2026-03-18 22:54:52.471554,Mumbai
+533,Phone,Furniture,ABC Corp,71,64,4763,180,2026-04-25 22:54:52.471557,Delhi
+534,Bag,Furniture,Global Traders,498,60,2499,180,2026-03-24 22:54:52.471561,Delhi
+535,Shoes,Electronics,SupplyHub,92,56,3699,147,2026-03-26 22:54:52.471566,Delhi
+536,Shoes,Furniture,Global Traders,379,67,4991,116,2026-04-27 22:54:52.471569,Delhi
+537,Chair,Electronics,ABC Corp,247,74,2058,56,2026-03-07 22:54:52.471573,Delhi
+538,Shoes,Electronics,SupplyHub,317,45,827,69,2026-04-14 22:54:52.471576,Delhi
+539,Laptop,Fashion,ABC Corp,39,87,550,31,2026-03-05 22:54:52.471579,Delhi
+540,Chair,Furniture,SupplyHub,386,58,1848,31,2026-03-13 22:54:52.471583,Mumbai
+541,Phone,Electronics,Global Traders,110,85,3875,106,2026-03-29 22:54:52.471587,Delhi
+542,Shoes,Furniture,SupplyHub,211,28,2106,111,2026-04-23 22:54:52.471590,Mumbai
+543,Laptop,Electronics,Global Traders,254,58,826,61,2026-04-13 22:54:52.471595,Bangalore
+544,Chair,Fashion,Global Traders,304,28,3488,114,2026-03-11 22:54:52.471599,Bangalore
+545,Chair,Furniture,ABC Corp,277,84,3950,70,2026-04-03 22:54:52.471602,Delhi
+546,Bag,Furniture,SupplyHub,195,59,3413,86,2026-03-24 22:54:52.471606,Bangalore
+547,Bag,Fashion,SupplyHub,92,78,1958,168,2026-04-03 22:54:52.471609,Mumbai
+548,Laptop,Fashion,Global Traders,35,67,666,59,2026-03-19 22:54:52.471613,Mumbai
+549,Laptop,Fashion,Global Traders,115,75,548,49,2026-04-14 22:54:52.471616,Mumbai
+550,Phone,Fashion,Global Traders,244,94,3864,82,2026-04-20 22:54:52.471620,Mumbai
+551,Chair,Fashion,Global Traders,133,36,4347,155,2026-03-08 22:54:52.471623,Delhi
+552,Laptop,Fashion,ABC Corp,275,65,856,189,2026-04-12 22:54:52.471626,Bangalore
+553,Laptop,Furniture,SupplyHub,16,64,1003,124,2026-04-26 22:54:52.471630,Bangalore
+554,Shoes,Fashion,SupplyHub,165,41,1833,123,2026-04-22 22:54:52.471633,Bangalore
+555,Shoes,Electronics,SupplyHub,242,80,3552,59,2026-04-17 22:54:52.471637,Bangalore
+556,Watch,Electronics,ABC Corp,120,98,3617,148,2026-03-05 22:54:52.471640,Mumbai
+557,Bag,Electronics,ABC Corp,381,78,3961,57,2026-03-27 22:54:52.471643,Delhi
+558,Watch,Furniture,ABC Corp,147,54,3293,30,2026-03-21 22:54:52.471647,Bangalore
+559,Chair,Furniture,ABC Corp,346,83,1492,11,2026-03-28 22:54:52.471650,Mumbai
+560,Shoes,Fashion,SupplyHub,422,28,4938,83,2026-03-27 22:54:52.471654,Delhi
+561,Bag,Electronics,Global Traders,31,33,1701,14,2026-04-28 22:54:52.471657,Mumbai
+562,Laptop,Furniture,SupplyHub,456,50,4310,161,2026-03-18 22:54:52.471661,Delhi
+563,Watch,Furniture,Global Traders,5,74,1425,146,2026-04-19 22:54:52.471664,Bangalore
+564,Chair,Furniture,Global Traders,181,30,3908,105,2026-03-04 22:54:52.471668,Bangalore
+565,Shoes,Furniture,ABC Corp,301,51,2200,190,2026-04-19 22:54:52.471671,Delhi
+566,Phone,Furniture,SupplyHub,71,68,4716,126,2026-03-16 22:54:52.471675,Mumbai
+567,Laptop,Fashion,Global Traders,417,24,3504,191,2026-03-16 22:54:52.471679,Mumbai
+568,Watch,Fashion,Global Traders,118,47,2837,24,2026-03-11 22:54:52.471682,Delhi
+569,Bag,Fashion,ABC Corp,220,48,545,119,2026-04-26 22:54:52.471686,Mumbai
+570,Watch,Furniture,SupplyHub,20,38,4820,86,2026-03-27 22:54:52.471691,Bangalore
+571,Laptop,Fashion,SupplyHub,474,65,1218,43,2026-04-22 22:54:52.471694,Bangalore
+572,Chair,Fashion,SupplyHub,146,32,1767,117,2026-03-24 22:54:52.471698,Delhi
+573,Chair,Fashion,Global Traders,283,50,3256,185,2026-04-09 22:54:52.471701,Bangalore
+574,Bag,Electronics,ABC Corp,220,30,896,25,2026-04-17 22:54:52.471704,Bangalore
+575,Shoes,Fashion,SupplyHub,35,88,2451,162,2026-04-08 22:54:52.471708,Mumbai
+576,Bag,Furniture,Global Traders,145,25,3440,38,2026-04-06 22:54:52.471711,Mumbai
+577,Bag,Fashion,SupplyHub,149,57,1593,119,2026-04-06 22:54:52.471714,Mumbai
+578,Watch,Electronics,Global Traders,135,67,4319,82,2026-03-13 22:54:52.471718,Bangalore
+579,Phone,Electronics,ABC Corp,224,37,4989,71,2026-03-25 22:54:52.471721,Bangalore
+580,Phone,Fashion,ABC Corp,56,26,3785,126,2026-03-02 22:54:52.471725,Mumbai
+581,Shoes,Fashion,ABC Corp,144,28,1450,101,2026-03-24 22:54:52.471728,Mumbai
+582,Laptop,Fashion,SupplyHub,260,51,3363,136,2026-03-29 22:54:52.471732,Delhi
+583,Shoes,Furniture,ABC Corp,246,24,2780,99,2026-03-20 22:54:52.471735,Bangalore
+584,Laptop,Fashion,ABC Corp,35,53,4713,68,2026-03-17 22:54:52.471739,Mumbai
+585,Chair,Furniture,Global Traders,50,97,4140,151,2026-04-15 22:54:52.471742,Mumbai
+586,Bag,Furniture,SupplyHub,250,100,2516,186,2026-03-22 22:54:52.471745,Bangalore
+587,Chair,Electronics,Global Traders,248,97,1826,196,2026-03-03 22:54:52.471749,Mumbai
+588,Laptop,Furniture,SupplyHub,286,69,1588,159,2026-03-03 22:54:52.471752,Delhi
+589,Bag,Fashion,Global Traders,440,23,4917,116,2026-03-18 22:54:52.471756,Bangalore
+590,Phone,Electronics,SupplyHub,315,28,2377,88,2026-04-11 22:54:52.471759,Mumbai
+591,Chair,Electronics,ABC Corp,368,78,3423,64,2026-03-01 22:54:52.471763,Delhi
+592,Chair,Fashion,SupplyHub,216,98,4947,194,2026-03-15 22:54:52.471766,Bangalore
+593,Laptop,Electronics,Global Traders,210,38,2192,93,2026-03-17 22:54:52.471770,Mumbai
+594,Laptop,Furniture,Global Traders,286,41,1985,43,2026-03-02 22:54:52.471774,Bangalore
+595,Phone,Fashion,ABC Corp,255,37,2312,103,2026-03-08 22:54:52.471777,Delhi
+596,Bag,Electronics,SupplyHub,103,65,4950,52,2026-03-28 22:54:52.471781,Delhi
+597,Bag,Electronics,SupplyHub,102,42,1465,171,2026-04-07 22:54:52.471785,Delhi
+598,Chair,Fashion,Global Traders,20,33,1821,13,2026-04-13 22:54:52.471788,Bangalore
+599,Chair,Electronics,ABC Corp,171,36,2439,43,2026-03-07 22:54:52.471793,Delhi
+600,Laptop,Fashion,Global Traders,253,39,1577,170,2026-03-21 22:54:52.471796,Mumbai
+601,Phone,Furniture,ABC Corp,119,71,3721,52,2026-04-16 22:54:52.471800,Mumbai
+602,Bag,Fashion,ABC Corp,224,87,3050,63,2026-03-15 22:54:52.471803,Bangalore
+603,Shoes,Electronics,Global Traders,338,37,1589,92,2026-04-27 22:54:52.471807,Bangalore
+604,Shoes,Electronics,SupplyHub,457,27,4370,23,2026-03-12 22:54:52.471810,Mumbai
+605,Shoes,Fashion,SupplyHub,313,91,2419,113,2026-04-09 22:54:52.471813,Bangalore
+606,Laptop,Electronics,ABC Corp,213,57,1929,100,2026-03-20 22:54:52.471817,Delhi
+607,Chair,Electronics,SupplyHub,143,25,4414,32,2026-04-11 22:54:52.471820,Mumbai
+608,Phone,Electronics,Global Traders,168,45,3988,150,2026-03-12 22:54:52.471824,Bangalore
+609,Phone,Electronics,SupplyHub,225,71,3131,96,2026-03-10 22:54:52.471828,Mumbai
+610,Laptop,Fashion,Global Traders,116,22,919,129,2026-04-19 22:54:52.471831,Delhi
+611,Bag,Fashion,SupplyHub,299,32,2334,185,2026-03-28 22:54:52.471834,Mumbai
+612,Laptop,Fashion,SupplyHub,278,97,930,13,2026-03-08 22:54:52.471838,Delhi
+613,Shoes,Furniture,SupplyHub,331,36,1540,50,2026-03-05 22:54:52.471843,Mumbai
+614,Laptop,Furniture,SupplyHub,248,97,3142,103,2026-03-06 22:54:52.471846,Bangalore
+615,Laptop,Fashion,SupplyHub,443,99,995,178,2026-03-17 22:54:52.471850,Mumbai
+616,Phone,Furniture,Global Traders,250,51,3824,57,2026-03-28 22:54:52.471853,Mumbai
+617,Chair,Furniture,Global Traders,404,91,4597,19,2026-03-08 22:54:52.471857,Delhi
+618,Phone,Furniture,Global Traders,413,74,609,27,2026-04-02 22:54:52.471860,Mumbai
+619,Laptop,Fashion,Global Traders,76,64,3820,82,2026-04-27 22:54:52.471864,Bangalore
+620,Shoes,Furniture,SupplyHub,74,64,3388,101,2026-03-04 22:54:52.471868,Bangalore
+621,Phone,Electronics,ABC Corp,306,32,1320,197,2026-04-11 22:54:52.471871,Delhi
+622,Phone,Furniture,SupplyHub,480,100,2837,19,2026-04-18 22:54:52.471874,Bangalore
+623,Bag,Furniture,Global Traders,222,64,607,140,2026-04-08 22:54:52.471878,Bangalore
+624,Phone,Furniture,Global Traders,180,77,4623,110,2026-03-01 22:54:52.471881,Delhi
+625,Watch,Furniture,Global Traders,31,93,4292,45,2026-04-07 22:54:52.471885,Mumbai
+626,Chair,Fashion,SupplyHub,413,49,2620,57,2026-03-14 22:54:52.471889,Mumbai
+627,Bag,Fashion,Global Traders,392,79,3978,54,2026-04-07 22:54:52.471892,Bangalore
+628,Phone,Fashion,Global Traders,262,77,4950,128,2026-03-20 22:54:52.471896,Bangalore
+629,Watch,Fashion,Global Traders,249,42,3762,137,2026-04-04 22:54:52.471900,Mumbai
+630,Phone,Furniture,Global Traders,451,39,2153,30,2026-03-22 22:54:52.471903,Delhi
+631,Chair,Furniture,ABC Corp,254,48,3294,35,2026-03-25 22:54:52.471906,Mumbai
+632,Watch,Electronics,ABC Corp,214,97,4254,27,2026-03-15 22:54:52.471910,Bangalore
+633,Bag,Fashion,ABC Corp,302,74,2882,53,2026-04-19 22:54:52.471913,Bangalore
+634,Phone,Electronics,SupplyHub,152,32,1632,145,2026-04-06 22:54:52.471917,Delhi
+635,Bag,Furniture,SupplyHub,141,29,1395,114,2026-04-01 22:54:52.471920,Mumbai
+636,Laptop,Fashion,Global Traders,127,88,2723,87,2026-03-01 22:54:52.471924,Bangalore
+637,Bag,Electronics,Global Traders,416,54,2164,59,2026-04-04 22:54:52.471927,Bangalore
+638,Watch,Electronics,Global Traders,31,61,2400,131,2026-03-18 22:54:52.471930,Bangalore
+639,Bag,Furniture,ABC Corp,110,98,3980,12,2026-04-10 22:54:52.471934,Bangalore
+640,Watch,Fashion,Global Traders,395,81,3448,57,2026-04-02 22:54:52.471937,Bangalore
+641,Bag,Electronics,SupplyHub,155,54,1275,154,2026-03-02 22:54:52.471941,Delhi
+642,Shoes,Fashion,SupplyHub,208,29,2630,57,2026-03-27 22:54:52.471944,Delhi
+643,Shoes,Furniture,SupplyHub,152,39,3271,18,2026-03-17 22:54:52.471948,Bangalore
+644,Watch,Furniture,Global Traders,291,93,3853,121,2026-03-05 22:54:52.471951,Mumbai
+645,Laptop,Fashion,Global Traders,484,98,736,120,2026-03-06 22:54:52.471955,Delhi
+646,Shoes,Furniture,ABC Corp,99,83,3405,17,2026-04-11 22:54:52.471958,Delhi
+647,Shoes,Furniture,SupplyHub,367,68,4740,103,2026-03-07 22:54:52.471961,Bangalore
+648,Watch,Furniture,Global Traders,188,52,3268,107,2026-03-29 22:54:52.471965,Mumbai
+649,Laptop,Electronics,ABC Corp,68,44,4444,188,2026-04-16 22:54:52.471968,Delhi
+650,Chair,Electronics,Global Traders,288,32,1985,138,2026-03-16 22:54:52.471972,Mumbai
+651,Watch,Furniture,ABC Corp,126,97,3640,33,2026-03-30 22:54:52.471975,Mumbai
+652,Bag,Furniture,ABC Corp,485,97,3842,113,2026-04-19 22:54:52.471979,Bangalore
+653,Laptop,Fashion,Global Traders,393,25,2668,104,2026-04-27 22:54:52.471982,Delhi
+654,Bag,Electronics,SupplyHub,462,41,580,49,2026-03-29 22:54:52.471986,Bangalore
+655,Bag,Electronics,Global Traders,361,72,2057,200,2026-03-29 22:54:52.471989,Bangalore
+656,Watch,Fashion,Global Traders,312,70,655,102,2026-03-14 22:54:52.471993,Bangalore
+657,Shoes,Electronics,SupplyHub,239,22,1728,186,2026-04-11 22:54:52.471996,Delhi
+658,Shoes,Electronics,ABC Corp,111,97,2911,94,2026-03-19 22:54:52.472000,Bangalore
+659,Shoes,Furniture,Global Traders,48,83,2192,51,2026-03-30 22:54:52.472003,Delhi
+660,Laptop,Fashion,Global Traders,396,64,4929,183,2026-03-01 22:54:52.472007,Mumbai
+661,Watch,Fashion,Global Traders,464,75,3688,45,2026-03-06 22:54:52.472010,Mumbai
+662,Shoes,Furniture,Global Traders,198,68,1908,149,2026-03-16 22:54:52.472014,Mumbai
+663,Shoes,Electronics,Global Traders,306,97,4195,35,2026-03-25 22:54:52.472017,Mumbai
+664,Watch,Furniture,Global Traders,175,58,4828,64,2026-04-08 22:54:52.472021,Bangalore
+665,Phone,Fashion,Global Traders,455,55,4173,24,2026-04-25 22:54:52.472024,Bangalore
+666,Watch,Electronics,Global Traders,163,34,4694,121,2026-03-15 22:54:52.472027,Bangalore
+667,Chair,Fashion,ABC Corp,112,64,1530,95,2026-04-02 22:54:52.472031,Delhi
+668,Watch,Furniture,ABC Corp,1,77,3985,173,2026-03-29 22:54:52.472035,Delhi
+669,Shoes,Furniture,SupplyHub,243,36,4461,132,2026-04-07 22:54:52.472039,Mumbai
+670,Phone,Fashion,ABC Corp,106,50,4461,184,2026-03-13 22:54:52.472042,Delhi
+671,Phone,Furniture,Global Traders,215,84,2451,28,2026-03-25 22:54:52.472045,Delhi
+672,Shoes,Fashion,SupplyHub,161,81,4021,80,2026-03-08 22:54:52.472049,Delhi
+673,Phone,Furniture,SupplyHub,341,48,3204,146,2026-04-21 22:54:52.472052,Delhi
+674,Watch,Electronics,SupplyHub,142,35,3516,29,2026-04-27 22:54:52.472056,Mumbai
+675,Watch,Electronics,SupplyHub,446,30,4238,111,2026-03-26 22:54:52.472059,Bangalore
+676,Phone,Furniture,ABC Corp,314,60,3218,175,2026-03-15 22:54:52.472063,Delhi
+677,Watch,Electronics,SupplyHub,444,36,4989,117,2026-04-16 22:54:52.472066,Mumbai
+678,Chair,Electronics,ABC Corp,374,25,4798,29,2026-03-04 22:54:52.472070,Delhi
+679,Phone,Electronics,Global Traders,488,31,2815,84,2026-03-21 22:54:52.472073,Delhi
+680,Laptop,Furniture,ABC Corp,63,31,2328,29,2026-03-03 22:54:52.472077,Delhi
+681,Shoes,Fashion,Global Traders,32,43,817,104,2026-04-04 22:54:52.472080,Delhi
+682,Watch,Fashion,Global Traders,73,25,2174,11,2026-03-20 22:54:52.472084,Delhi
+683,Chair,Electronics,ABC Corp,419,81,4510,68,2026-04-21 22:54:52.472087,Mumbai
+684,Bag,Furniture,SupplyHub,26,34,4355,171,2026-04-20 22:54:52.472091,Delhi
+685,Chair,Furniture,Global Traders,60,56,4098,51,2026-03-06 22:54:52.472094,Bangalore
+686,Phone,Fashion,SupplyHub,366,94,2613,45,2026-03-13 22:54:52.472097,Mumbai
+687,Phone,Electronics,Global Traders,398,25,4859,178,2026-03-10 22:54:52.472101,Mumbai
+688,Shoes,Electronics,Global Traders,282,45,2651,35,2026-04-16 22:54:52.472105,Bangalore
+689,Laptop,Furniture,SupplyHub,105,99,3246,54,2026-03-11 22:54:52.472108,Bangalore
+690,Laptop,Furniture,SupplyHub,276,69,2338,169,2026-03-07 22:54:52.472112,Mumbai
+691,Phone,Fashion,ABC Corp,16,71,2895,98,2026-03-17 22:54:52.472116,Delhi
+692,Chair,Furniture,SupplyHub,54,94,4399,64,2026-04-18 22:54:52.472120,Delhi
+693,Shoes,Fashion,SupplyHub,128,79,1096,128,2026-03-26 22:54:52.472123,Bangalore
+694,Chair,Furniture,ABC Corp,220,54,2920,166,2026-04-17 22:54:52.472127,Delhi
+695,Laptop,Furniture,SupplyHub,98,83,1940,137,2026-04-01 22:54:52.472130,Bangalore
+696,Bag,Fashion,ABC Corp,296,27,3776,60,2026-04-01 22:54:52.472134,Delhi
+697,Bag,Fashion,ABC Corp,192,40,4837,145,2026-03-18 22:54:52.472137,Delhi
+698,Chair,Furniture,SupplyHub,6,26,3776,89,2026-04-27 22:54:52.472140,Delhi
+699,Phone,Electronics,Global Traders,99,42,1212,57,2026-03-08 22:54:52.472144,Mumbai
+700,Shoes,Fashion,Global Traders,467,21,3587,128,2026-04-16 22:54:52.472147,Delhi
+701,Watch,Electronics,Global Traders,33,63,4606,143,2026-03-26 22:54:52.472151,Delhi
+702,Shoes,Electronics,SupplyHub,217,44,1806,187,2026-04-20 22:54:52.472154,Delhi
+703,Bag,Electronics,ABC Corp,203,72,3364,145,2026-03-31 22:54:52.472158,Bangalore
+704,Shoes,Electronics,SupplyHub,294,31,1331,87,2026-04-09 22:54:52.472161,Bangalore
+705,Bag,Fashion,ABC Corp,235,33,861,39,2026-04-08 22:54:52.472164,Delhi
+706,Phone,Fashion,Global Traders,146,53,2421,45,2026-03-15 22:54:52.472168,Bangalore
+707,Watch,Electronics,ABC Corp,80,80,4458,33,2026-03-18 22:54:52.472171,Bangalore
+708,Bag,Fashion,Global Traders,33,36,3516,169,2026-04-03 22:54:52.472175,Bangalore
+709,Chair,Furniture,Global Traders,330,94,3547,84,2026-04-18 22:54:52.472178,Mumbai
+710,Laptop,Furniture,ABC Corp,94,28,4442,176,2026-03-04 22:54:52.472181,Delhi
+711,Bag,Fashion,SupplyHub,36,82,2220,178,2026-04-06 22:54:52.472185,Bangalore
+712,Chair,Fashion,Global Traders,122,80,839,47,2026-03-29 22:54:52.472188,Delhi
+713,Chair,Furniture,ABC Corp,211,48,3075,24,2026-04-25 22:54:52.472192,Bangalore
+714,Chair,Furniture,SupplyHub,87,94,2988,184,2026-04-21 22:54:52.472195,Mumbai
+715,Phone,Fashion,Global Traders,436,95,2720,105,2026-04-16 22:54:52.472199,Delhi
+716,Watch,Fashion,Global Traders,221,48,2035,183,2026-03-24 22:54:52.472202,Bangalore
+717,Chair,Furniture,Global Traders,216,84,2799,35,2026-03-16 22:54:52.472206,Mumbai
+718,Laptop,Fashion,ABC Corp,87,83,4390,68,2026-04-02 22:54:52.472209,Delhi
+719,Phone,Furniture,Global Traders,330,32,3869,71,2026-03-02 22:54:52.472213,Mumbai
+720,Watch,Electronics,ABC Corp,314,31,2853,34,2026-03-01 22:54:52.472217,Mumbai
+721,Bag,Electronics,Global Traders,460,97,3359,171,2026-03-10 22:54:52.472220,Bangalore
+722,Phone,Fashion,ABC Corp,195,29,3999,106,2026-03-22 22:54:52.472224,Mumbai
+723,Shoes,Fashion,SupplyHub,442,54,614,192,2026-04-01 22:54:52.472227,Bangalore
+724,Bag,Fashion,SupplyHub,233,76,4052,99,2026-03-14 22:54:52.472230,Delhi
+725,Watch,Fashion,ABC Corp,426,76,4847,47,2026-03-03 22:54:52.472234,Delhi
+726,Phone,Fashion,ABC Corp,100,83,1492,94,2026-03-05 22:54:52.472237,Mumbai
+727,Shoes,Electronics,SupplyHub,220,29,1877,197,2026-03-22 22:54:52.472241,Mumbai
+728,Shoes,Fashion,Global Traders,369,27,3759,51,2026-03-01 22:54:52.472244,Delhi
+729,Phone,Fashion,ABC Corp,44,75,1919,135,2026-04-28 22:54:52.472247,Bangalore
+730,Watch,Electronics,Global Traders,112,97,681,28,2026-03-08 22:54:52.472251,Bangalore
+731,Chair,Fashion,ABC Corp,46,55,3982,183,2026-04-27 22:54:52.472254,Delhi
+732,Phone,Fashion,ABC Corp,31,36,3308,188,2026-03-10 22:54:52.472258,Delhi
+733,Watch,Fashion,Global Traders,148,25,4932,196,2026-03-02 22:54:52.472261,Bangalore
+734,Shoes,Furniture,ABC Corp,124,32,741,171,2026-03-09 22:54:52.472265,Mumbai
+735,Bag,Furniture,Global Traders,37,33,3804,184,2026-04-14 22:54:52.472268,Bangalore
+736,Watch,Furniture,SupplyHub,126,79,860,185,2026-04-26 22:54:52.472271,Mumbai
+737,Chair,Fashion,Global Traders,436,32,2041,85,2026-04-03 22:54:52.472275,Delhi
+738,Bag,Fashion,Global Traders,378,85,2480,40,2026-03-17 22:54:52.472278,Bangalore
+739,Watch,Fashion,SupplyHub,175,22,931,169,2026-04-27 22:54:52.472282,Mumbai
+740,Chair,Fashion,SupplyHub,177,36,3357,184,2026-03-05 22:54:52.472285,Delhi
+741,Bag,Electronics,ABC Corp,77,84,3479,176,2026-03-15 22:54:52.472288,Mumbai
+742,Laptop,Electronics,SupplyHub,68,97,937,45,2026-04-13 22:54:52.472292,Mumbai
+743,Phone,Fashion,Global Traders,422,62,3500,93,2026-04-13 22:54:52.472295,Delhi
+744,Chair,Fashion,SupplyHub,112,92,1749,179,2026-03-30 22:54:52.472299,Delhi
+745,Laptop,Fashion,ABC Corp,182,36,2078,158,2026-04-01 22:54:52.472302,Bangalore
+746,Laptop,Electronics,ABC Corp,63,53,1269,145,2026-04-05 22:54:52.472306,Delhi
+747,Chair,Electronics,Global Traders,431,99,3293,50,2026-04-14 22:54:52.472309,Bangalore
+748,Bag,Fashion,SupplyHub,172,90,3902,21,2026-04-12 22:54:52.472312,Delhi
+749,Chair,Electronics,SupplyHub,459,29,4029,45,2026-03-25 22:54:52.472316,Mumbai
+750,Phone,Fashion,ABC Corp,137,80,3774,23,2026-03-02 22:54:52.472319,Delhi
+751,Bag,Electronics,Global Traders,237,53,3506,65,2026-03-07 22:54:52.472323,Mumbai
+752,Bag,Furniture,ABC Corp,297,86,4678,95,2026-03-02 22:54:52.472326,Mumbai
+753,Shoes,Fashion,ABC Corp,50,92,1752,128,2026-03-02 22:54:52.472329,Mumbai
+754,Phone,Furniture,Global Traders,206,37,4196,38,2026-03-21 22:54:52.472333,Delhi
+755,Bag,Electronics,Global Traders,262,88,2847,81,2026-03-27 22:54:52.472336,Mumbai
+756,Phone,Fashion,Global Traders,186,86,1817,169,2026-04-10 22:54:52.472340,Delhi
+757,Phone,Electronics,SupplyHub,376,38,754,94,2026-03-13 22:54:52.472343,Mumbai
+758,Chair,Furniture,ABC Corp,37,24,4080,36,2026-03-05 22:54:52.472347,Bangalore
+759,Shoes,Furniture,ABC Corp,103,39,2634,180,2026-03-25 22:54:52.472350,Mumbai
+760,Watch,Electronics,ABC Corp,363,31,2259,21,2026-03-17 22:54:52.472354,Bangalore
+761,Phone,Fashion,ABC Corp,478,25,2756,170,2026-04-26 22:54:52.472357,Bangalore
+762,Chair,Furniture,SupplyHub,14,40,1254,25,2026-03-07 22:54:52.472361,Mumbai
+763,Watch,Fashion,SupplyHub,477,96,1017,114,2026-03-17 22:54:52.472364,Bangalore
+764,Laptop,Fashion,Global Traders,382,58,2237,128,2026-03-31 22:54:52.472368,Mumbai
+765,Watch,Electronics,ABC Corp,143,89,1200,112,2026-03-23 22:54:52.472372,Delhi
+766,Watch,Electronics,ABC Corp,382,62,2369,146,2026-03-29 22:54:52.472375,Delhi
+767,Laptop,Electronics,SupplyHub,342,28,3545,152,2026-03-03 22:54:52.472378,Mumbai
+768,Laptop,Furniture,Global Traders,192,88,2278,164,2026-04-18 22:54:52.472382,Delhi
+769,Bag,Furniture,ABC Corp,50,65,4223,66,2026-03-24 22:54:52.472387,Bangalore
+770,Bag,Furniture,ABC Corp,123,30,4744,132,2026-04-13 22:54:52.472390,Delhi
+771,Laptop,Electronics,ABC Corp,290,99,3258,160,2026-04-24 22:54:52.472393,Mumbai
+772,Phone,Furniture,Global Traders,418,69,2398,40,2026-04-25 22:54:52.472397,Bangalore
+773,Shoes,Furniture,ABC Corp,415,88,1364,63,2026-03-27 22:54:52.472401,Mumbai
+774,Shoes,Electronics,SupplyHub,98,45,2900,55,2026-04-10 22:54:52.472405,Delhi
+775,Bag,Fashion,Global Traders,237,76,642,22,2026-04-03 22:54:52.472408,Bangalore
+776,Watch,Electronics,SupplyHub,77,32,2545,194,2026-04-10 22:54:52.472411,Delhi
+777,Chair,Fashion,ABC Corp,486,58,3357,40,2026-03-01 22:54:52.472415,Delhi
+778,Chair,Furniture,SupplyHub,253,34,3125,153,2026-03-26 22:54:52.472418,Bangalore
+779,Watch,Furniture,Global Traders,156,47,3937,150,2026-03-04 22:54:52.472422,Mumbai
+780,Watch,Electronics,SupplyHub,330,49,2312,132,2026-04-04 22:54:52.472425,Bangalore
+781,Shoes,Furniture,SupplyHub,126,57,1249,94,2026-04-09 22:54:52.472429,Delhi
+782,Laptop,Electronics,ABC Corp,370,39,3264,153,2026-03-27 22:54:52.472432,Mumbai
+783,Chair,Furniture,SupplyHub,378,78,4966,92,2026-03-13 22:54:52.472436,Bangalore
+784,Phone,Electronics,SupplyHub,38,97,1169,70,2026-03-25 22:54:52.472440,Delhi
+785,Watch,Furniture,ABC Corp,225,67,3731,73,2026-03-26 22:54:52.472444,Delhi
+786,Phone,Electronics,Global Traders,242,72,3475,174,2026-04-04 22:54:52.472447,Bangalore
+787,Shoes,Furniture,ABC Corp,61,31,2709,23,2026-04-11 22:54:52.472451,Bangalore
+788,Bag,Fashion,Global Traders,312,80,1337,85,2026-04-25 22:54:52.472454,Bangalore
+789,Chair,Furniture,SupplyHub,241,86,787,26,2026-03-23 22:54:52.472458,Delhi
+790,Watch,Electronics,SupplyHub,336,41,1126,103,2026-03-16 22:54:52.472462,Bangalore
+791,Bag,Fashion,SupplyHub,268,42,995,74,2026-03-28 22:54:52.472465,Mumbai
+792,Phone,Furniture,Global Traders,482,98,4219,38,2026-03-14 22:54:52.472468,Mumbai
+793,Chair,Furniture,ABC Corp,114,54,2313,87,2026-04-25 22:54:52.472472,Mumbai
+794,Shoes,Fashion,SupplyHub,288,94,1278,88,2026-04-14 22:54:52.472475,Bangalore
+795,Chair,Furniture,Global Traders,376,94,3919,13,2026-04-18 22:54:52.472479,Bangalore
+796,Bag,Furniture,ABC Corp,323,54,657,108,2026-03-21 22:54:52.472482,Bangalore
+797,Laptop,Electronics,Global Traders,179,50,1838,156,2026-04-13 22:54:52.472486,Delhi
+798,Chair,Electronics,ABC Corp,23,84,919,107,2026-04-16 22:54:52.472491,Delhi
+799,Bag,Fashion,Global Traders,384,88,1138,73,2026-04-21 22:54:52.472494,Delhi
+800,Shoes,Furniture,ABC Corp,285,93,2535,139,2026-03-19 22:54:52.472498,Delhi

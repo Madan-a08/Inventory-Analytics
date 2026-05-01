@@ -1,16 +1,18 @@
-# 🛒 E-Commerce Sales Insights Dashboard
+# 📦 Smart Inventory & Demand Analytics Dashboard
 
 ## 📊 Overview
-This project is a web-based dashboard designed to analyze and visualize e-commerce sales data. It helps in understanding business performance through key metrics, charts, and reports.
+This project is a web-based dashboard designed to analyze and visualize **inventory management data**.  
+It helps businesses monitor stock levels, supplier performance, and demand patterns to optimize inventory decisions.
 
 ---
 
 ## 🚀 Features
-- 📈 KPI Metrics (Total Sales, Total Orders, Average Order Value)
-- 📊 Sales Trend Visualization (Monthly Analysis)
-- 🏷️ Category-wise Sales Insights
-- 📄 PDF Report Generation
-- 🔍 Date Range Filtering
+- 📊 Inventory KPIs (Total Products, Low Stock Items, Inventory Value, Avg Demand)
+- ⚠️ Low Stock Alerts System
+- 📦 Supplier-wise Stock Analysis
+- 📉 Demand vs Stock Visualization
+- 📄 Inventory Health Report (PDF Generation)
+- 🔄 Real-time data fetching via REST APIs
 
 ---
 
@@ -20,39 +22,54 @@ This project is a web-based dashboard designed to analyze and visualize e-commer
 - **Frontend:** HTML, CSS, JavaScript
 - **Visualization:** Chart.js
 - **Report Generation:** FPDF
+- **API Handling:** Flask REST APIs + CORS
 
 ---
 
 ## 📸 Screenshots
 
-### 📌 Dashboard
-
+### 📌 Dashboard View
 ![Dashboard](screenshots/dashboard.jpeg)
 
+### 📌 Supplier Analysis Chart
+![Chart](screenshots/chart.jpeg)
 
-### 📌 Report Output
-![Report](screenshots/report.png)
+### 📌 Inventory Report
+![Report](screenshots/report.jpeg)
 
+---
+
+## 📁 Project Structure
 ecommerce-dashboard/
 │
 ├── backend/
-│   └── app.py
+│ ├── inventory_app.py
+│ └── inventory_generator.py
 │
 ├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
+│ ├── index.html
+│ ├── style.css
+│ └── script.js
 │
 ├── data/
-│   └── orders.csv
+│ └── inventory_data.csv
 │
 ├── reports/
-│   └── report.pdf
+│ └── inventory_report.pdf
 │
 ├── screenshots/
-│   ├── dashboard.jpeg
-│   ├── chart.jpeg
-│   └── report.jpeg
+│ ├── dashboard.jpeg
+│ ├── chart.jpeg
+│ └── report.jpeg
 │
 ├── README.md
 └── .gitignore
+
+---
+
+## ⚙️ How to Run Locally
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/your-username/inventory-dashboard.git
+cd inventory-dashboard
